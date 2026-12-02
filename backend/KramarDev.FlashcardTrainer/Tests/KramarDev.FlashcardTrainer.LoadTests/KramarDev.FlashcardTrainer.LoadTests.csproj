@@ -9,6 +9,10 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <ProjectReference Include="..\KramarDev.FlashcardTrainer.TestDataGenerator\KramarDev.FlashcardTrainer.TestDataGenerator.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
     <Reference Include="LoadTestEngine">
       <HintPath>..\..\Lib\LoadTestEngine.dll</HintPath>
     </Reference>
