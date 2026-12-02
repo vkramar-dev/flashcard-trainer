@@ -14,13 +14,13 @@ var sessions = new ConcurrentDictionary<string, TrainingSession>();
 
 try
 {
-    GeneratedUser[] users = await DataGenerator.GenerateUsersWithSetsAndCardsAsync(1_000, 1, 120);
+    GeneratedUser[] users = await DataGenerator.GenerateUsersWithSetsAndCardsAsync(800, 1, 120);
     string[] userTokens = users.Select(x => x.Token).ToArray();
 
     TestScenario<string>[] scenarios = [CreateScenario_1(), CreateScenario_2(), CreateScenario_3()];
 
-    //var result = await LoadTestRunner.RunAsync<string>(userTokens, 20, 60, scenarios);
-    var result = await LoadTestRunner.RunSteppedLoadAsync(userTokens, 20, 1_200, 20, scenarios);
+    //var result = await LoadTestRunner.RunLoadAsync<string>(userTokens, 20, 60, scenarios);
+    var result = await LoadTestRunner.RunSteppedLoadAsync(userTokens, 10, 800, 20, scenarios);
 }
 finally
 {
