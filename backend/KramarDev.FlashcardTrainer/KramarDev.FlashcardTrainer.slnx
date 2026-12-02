@@ -1,4 +1,11 @@
 <Solution>
-  <Folder Name="/Lib/" />
+  <Folder Name="/Lib/">
+    <File Path="Lib/LoadTestEngine.dll" />
+  </Folder>
+  <Folder Name="/Tests/">
+    <Project Path="Tests/KramarDev.FlashcardTrainer.TestDataGenerator/KramarDev.FlashcardTrainer.TestDataGenerator.csproj" Id="7cb1a22f-35e4-44b5-9752-67d5de9574b8" />
+    <Project Path="Tests/KramarDev.FlashcardTrainer.LoadTests/KramarDev.FlashcardTrainer.LoadTests.csproj" Id="96bdc4a2-bda3-444c-ba0e-6c215ebff8f1" />
+    <Project Path="Tests/KramarDev.FlashcardTrainer.UnitTests/KramarDev.FlashcardTrainer.UnitTests.csproj" Id="907ad1d4-6ff2-4aac-84cb-bfd73f34fd3a" />
+  </Folder>
   <Project Path="KramarDev.FlashcardTrainer.WebAPI/KramarDev.FlashcardTrainer.WebAPI.csproj" />
 </Solution>
