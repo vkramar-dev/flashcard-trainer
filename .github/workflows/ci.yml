@@ -1,0 +1,44 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  build-and-test:
+    name: Build and test
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+
+    defaults:
+      run:
+        working-directory: backend/KramarDev.FlashcardTrainer
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+
+      - name: Set up .NET
+        uses: actions/setup-dotnet@v6
+        with:
+          global-json-file: backend/KramarDev.FlashcardTrainer/global.json
+
+      - name: Restore
+        run: dotnet restore KramarDev.FlashcardTrainer.slnx
+
+      - name: Build
+        run: dotnet build KramarDev.FlashcardTrainer.slnx --configuration Release --no-restore
+
+      - name: Unit Tests
+        run: dotnet test --project Tests/KramarDev.FlashcardTrainer.UnitTests --configuration Release --no-build
+
+      # The tests start SQL Server and MongoDB in Docker by themselves.
+      - name: Integration Tests
+        run: dotnet test --project Tests/KramarDev.FlashcardTrainer.IntegrationTests --configuration Release --no-build

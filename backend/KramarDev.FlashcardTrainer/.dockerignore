@@ -1,0 +1,21 @@
+# Only the sources of the application enter the build context.
+**
+!global.json
+!Directory.Build.props
+!Directory.Packages.props
+!.editorconfig
+!KramarDev.FlashcardTrainer.*/**
+
+# Never send local settings, secrets, or generated files.
+# appsettings.json has only placeholders for secrets, the real values come from the environment.
+**/bin/
+**/obj/
+**/appsettings.*.json
+**/launchSettings.json
+**/.env*
+**/*.user
+**/*.pfx
+**/*.p12
+**/*.pem
+**/*.key
+**/*.log

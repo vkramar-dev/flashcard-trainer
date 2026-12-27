@@ -1,0 +1,21 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".editorconfig" />
+    <File Path="Directory.Build.props" />
+    <File Path="Directory.Packages.props" />
+    <File Path="global.json" />
+  </Folder>
+  <Folder Name="/Tests/">
+    <Project Path="Tests/KramarDev.FlashcardTrainer.IntegrationTests/KramarDev.FlashcardTrainer.IntegrationTests.csproj" />
+    <Project Path="Tests/KramarDev.FlashcardTrainer.LoadTests/KramarDev.FlashcardTrainer.LoadTests.csproj" />
+    <Project Path="Tests/KramarDev.FlashcardTrainer.TestDataGenerator/KramarDev.FlashcardTrainer.TestDataGenerator.csproj" />
+    <Project Path="Tests/KramarDev.FlashcardTrainer.UnitTests/KramarDev.FlashcardTrainer.UnitTests.csproj" Id="4cb4d24a-908c-4dbd-b320-406975da1987" />
+  </Folder>
+  <Project Path="KramarDev.FlashcardTrainer.BIZ.Core/KramarDev.FlashcardTrainer.BIZ.Core.csproj" Id="92cdffe8-df93-4833-9cbc-d190f25df0ac" />
+  <Project Path="KramarDev.FlashcardTrainer.DAL.Auth/KramarDev.FlashcardTrainer.DAL.Auth.csproj" Id="cfd4b359-29ac-4189-ba59-28fbffbdec4c" />
+  <Project Path="KramarDev.FlashcardTrainer.DAL.Learning/KramarDev.FlashcardTrainer.DAL.Learning.csproj" Id="a81d5de7-46ab-4da1-aa83-8bb0e06f1204" />
+  <Project Path="KramarDev.FlashcardTrainer.IBIZ.Core/KramarDev.FlashcardTrainer.IBIZ.Core.csproj" Id="beccb13e-e41e-41fe-ae2f-c1573e5df747" />
+  <Project Path="KramarDev.FlashcardTrainer.IDAL.Auth/KramarDev.FlashcardTrainer.IDAL.Auth.csproj" Id="20b5155a-071c-4280-aee5-463797c41bf1" />
+  <Project Path="KramarDev.FlashcardTrainer.IDAL.Learning/KramarDev.FlashcardTrainer.IDAL.Learning.csproj" Id="d8f3b2dd-0d00-418c-9026-3dd8a5ea60eb" />
+  <Project Path="KramarDev.FlashcardTrainer.WebApi/KramarDev.FlashcardTrainer.WebApi.csproj" />
+</Solution>

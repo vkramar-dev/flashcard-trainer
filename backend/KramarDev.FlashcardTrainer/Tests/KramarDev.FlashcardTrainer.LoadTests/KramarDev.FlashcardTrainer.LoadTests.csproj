@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <ServerGarbageCollection>true</ServerGarbageCollection>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="LoadTestEngine" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\KramarDev.FlashcardTrainer.TestDataGenerator\KramarDev.FlashcardTrainer.TestDataGenerator.csproj" />
+  </ItemGroup>
+
+</Project>

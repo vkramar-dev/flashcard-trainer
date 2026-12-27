@@ -1,0 +1,27 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <UseMicrosoftTestingPlatformRunner>true</UseMicrosoftTestingPlatformRunner>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Content Include="xunit.runner.json" CopyToOutputDirectory="IfDifferent" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="xunit.v3.mtp-v2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\KramarDev.FlashcardTrainer.BIZ.Core\KramarDev.FlashcardTrainer.BIZ.Core.csproj" />
+    <ProjectReference Include="..\..\KramarDev.FlashcardTrainer.IBIZ.Core\KramarDev.FlashcardTrainer.IBIZ.Core.csproj" />
+    <ProjectReference Include="..\..\KramarDev.FlashcardTrainer.IDAL.Auth\KramarDev.FlashcardTrainer.IDAL.Auth.csproj" />
+    <ProjectReference Include="..\..\KramarDev.FlashcardTrainer.IDAL.Learning\KramarDev.FlashcardTrainer.IDAL.Learning.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Using Include="Xunit" />
+  </ItemGroup>
+
+</Project>

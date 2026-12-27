@@ -1,0 +1,26 @@
+# Allow only inputs required to build and serve the frontend.
+**
+!package.json
+!package-lock.json
+!index.html
+!tsconfig.json
+!vite.config.ts
+!eslint.config.js
+!nginx.conf
+!src/
+!src/**
+!public/
+!public/**
+
+# Keep local configuration, secrets, and generated files out of both stages.
+**/.env*
+**/.npmrc
+**/node_modules/
+**/dist/
+**/*.map
+**/*.pfx
+**/*.p12
+**/*.pem
+**/*.key
+**/*.log
+public/web.config

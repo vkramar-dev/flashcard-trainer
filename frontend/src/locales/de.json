@@ -1,0 +1,466 @@
+{
+  "app": {
+    "documentTitle": "Kostenloser Karteikarten-Trainer – ohne Werbung, ohne Abo",
+    "name": "Flashcard Trainer"
+  },
+  "common": {
+    "cancel": "Abbrechen",
+    "save": "Speichern",
+    "saving": "Wird gespeichert...",
+    "confirm": "Bestätigen",
+    "remove": "Entfernen",
+    "discard": "Verwerfen",
+    "back": "Zurück",
+    "backToSets": "Zurück zu den Sets",
+    "retry": "Erneut versuchen",
+    "loading": "Wird geladen...",
+    "somethingWentWrong": "Etwas ist schiefgelaufen",
+    "unknown": "unbekannt",
+    "ok": "OK",
+    "front": "Vorderseite",
+    "backSide": "Rückseite",
+    "next": "Weiter",
+    "all": "Alle",
+    "addCard": "Karte hinzufügen",
+    "cards": "Karten"
+  },
+  "nav": {
+    "home": "Start",
+    "statistics": "Statistik",
+    "settings": "Einstellungen",
+    "about": "Über uns",
+    "signIn": "Anmelden",
+    "signUp": "Registrieren",
+    "signOut": "Abmelden",
+    "openMenu": "Menü öffnen",
+    "main": "Hauptnavigation",
+    "language": "Sprache"
+  },
+  "footer": {
+    "storageUsed": "Speicher belegt:",
+    "storageUsedAria": "Belegter Speicher",
+    "usedCharacters": "{{used}} von {{limit}} Zeichen belegt"
+  },
+  "home": {
+    "checkingSession": "Sitzung wird geprüft...",
+    "yourSets": "Deine Sets",
+    "startOrCreate": "Trainiere mit einem Set oder lege ein neues an.",
+    "newSet": "Neues Set",
+    "loadingSets": "Sets werden geladen...",
+    "couldNotLoad": "Die Sets konnten nicht geladen werden.",
+    "couldNotStart": "Das Training konnte nicht gestartet werden.",
+    "removeTitle": "Dieses Set entfernen?",
+    "removeDescription_one": "„{{name}}“ und die enthaltene Karte werden dauerhaft gelöscht, einschließlich deines Lernfortschritts.",
+    "removeDescription_few": "„{{name}}“ und alle {{count}} Karten werden dauerhaft gelöscht, einschließlich deines Lernfortschritts.",
+    "removeDescription_many": "„{{name}}“ und alle {{count}} Karten werden dauerhaft gelöscht, einschließlich deines Lernfortschritts.",
+    "removeDescription_other": "„{{name}}“ und alle {{count}} Karten werden dauerhaft gelöscht, einschließlich deines Lernfortschritts.",
+    "heroTitle": "Lernen mit Karteikarten",
+    "heroSubtitle": "Lege Sets an, trainiere und mach auf jedem Gerät weiter.",
+    "heroFree": "100 % kostenlos · Keine Werbung · Kein Abo",
+    "createAccount": "Konto erstellen",
+    "signIn": "Anmelden",
+    "highlightCreate": "Karten selbst anlegen oder aus einer CSV-Datei importieren",
+    "highlightTrack": "Sieh, was du schon kannst und was noch Übung braucht",
+    "highlightResume": "Mach genau dort weiter, wo du aufgehört hast",
+    "emptyTitle": "Leg dein erstes Set an",
+    "emptyDescription": "Füg Karten hinzu und starte in wenigen Minuten.",
+    "createFirst": "Erstes Set erstellen",
+    "importLater": "Karten kannst du importieren, sobald das Set angelegt ist.",
+    "newHere": "Neu hier?"
+  },
+  "sets": {
+    "actionsFor": "Aktionen für {{name}}",
+    "startTraining": "Training starten: {{name}}",
+    "start": "Starten",
+    "viewCards": "Karten ansehen",
+    "addEdit": "Bearbeiten",
+    "import": "Importieren",
+    "export": "Exportieren",
+    "statistics": "Statistik",
+    "remove": "Entfernen",
+    "modified": "Geändert: {{date}}",
+    "lastTrained": "Zuletzt trainiert: {{date}}",
+    "cardCount_one": "{{count}} Karte",
+    "cardCount_few": "{{count}} Karten",
+    "cardCount_many": "{{count}} Karten",
+    "cardCount_other": "{{count}} Karten",
+    "loadingCards": "Karten werden geladen...",
+    "setNotFound": "Dieses Set wurde nicht gefunden.",
+    "noCardsTitle": "In diesem Set sind noch keine Karten.",
+    "noCardsDescription": "Karten, die du beim Bearbeiten hinzufügst, erscheinen hier.",
+    "viewAria": "Kartenansicht",
+    "tiles": "Kacheln",
+    "list": "Liste"
+  },
+  "edit": {
+    "titleNew": "Neues Set",
+    "titleEdit": "Set bearbeiten",
+    "description": "Karten werden erst beim Speichern übernommen. Leere Zeilen werden ignoriert.",
+    "loading": "Set wird geladen...",
+    "setName": "Name des Sets",
+    "nameRequired": "Bitte gib einen Namen für dieses Set ein.",
+    "nameTooLong": "Der Name darf höchstens {{max}} Zeichen lang sein.",
+    "frontRequired": "Bitte eine Vorderseite eingeben.",
+    "frontTooLong": "Die Vorderseite darf höchstens {{max}} Zeichen lang sein.",
+    "backTooLong": "Die Rückseite darf höchstens {{max}} Zeichen lang sein.",
+    "everyCardNeedsFront": "Jede Karte braucht eine Vorderseite.",
+    "duplicateFront": "Eine Karte mit dieser Vorderseite gibt es in diesem Set schon.",
+    "removeCard": "Karte {{number}} entfernen",
+    "discardTitle": "Ungespeicherte Änderungen verwerfen?",
+    "discardDescription": "Du hast Änderungen, die noch nicht gespeichert sind. Wenn du jetzt gehst, gehen sie verloren."
+  },
+  "import": {
+    "title": "Karten in {{name}} importieren",
+    "titlePlain": "Karten importieren",
+    "help": "Wähle eine CSV-Datei mit einer Karte pro Zeile: Die erste Spalte ist die Vorderseite, die zweite die Rückseite. Die Rückseite darf leer sein. Beispiel:",
+    "chooseFile": "CSV-Datei wählen",
+    "ready_one": "— {{count}} Karte kann importiert werden",
+    "ready_few": "— {{count}} Karten können importiert werden",
+    "ready_many": "— {{count}} Karten können importiert werden",
+    "ready_other": "— {{count}} Karten können importiert werden",
+    "how": "Wie sollen die Karten hinzugefügt werden?",
+    "append": "An die vorhandenen Karten anhängen",
+    "replace": "Alle vorhandenen Karten ersetzen",
+    "replaceWarning_one": "Die vorhandene Karte in diesem Set wird zusammen mit dem Lernfortschritt gelöscht.",
+    "replaceWarning_few": "Alle {{count}} vorhandenen Karten in diesem Set werden zusammen mit dem Lernfortschritt gelöscht.",
+    "replaceWarning_many": "Alle {{count}} vorhandenen Karten in diesem Set werden zusammen mit dem Lernfortschritt gelöscht.",
+    "replaceWarning_other": "Alle {{count}} vorhandenen Karten in diesem Set werden zusammen mit dem Lernfortschritt gelöscht.",
+    "importing": "Wird importiert...",
+    "import": "Importieren",
+    "unreadable": "Die Datei konnte nicht gelesen werden. Bitte eine gültige CSV-Datei wählen.",
+    "quoteStart": "Ein Wert in Anführungszeichen muss am Anfang der Spalte stehen.",
+    "unclosed": "Die Datei enthält einen nicht geschlossenen Wert in Anführungszeichen.",
+    "emptyFile": "Die Datei enthält keine Karten.",
+    "noValidRows": "Es wurden keine gültigen Zeilen gefunden. Jede Zeile braucht eine Vorderseite mit höchstens {{frontMax}} Zeichen. Die Rückseite darf leer sein und höchstens {{backMax}} Zeichen haben.",
+    "invalidRows_one": "Zeile {{rows}} braucht eine Vorderseite mit höchstens {{frontMax}} Zeichen. Die Rückseite darf leer sein und höchstens {{backMax}} Zeichen haben.",
+    "invalidRows_few": "Die Zeilen {{rows}} brauchen eine Vorderseite mit höchstens {{frontMax}} Zeichen. Die Rückseite darf leer sein und höchstens {{backMax}} Zeichen haben.",
+    "invalidRows_many": "Die Zeilen {{rows}} brauchen eine Vorderseite mit höchstens {{frontMax}} Zeichen. Die Rückseite darf leer sein und höchstens {{backMax}} Zeichen haben.",
+    "invalidRows_other": "Die Zeilen {{rows}} brauchen eine Vorderseite mit höchstens {{frontMax}} Zeichen. Die Rückseite darf leer sein und höchstens {{backMax}} Zeichen haben."
+  },
+  "training": {
+    "title": "Training",
+    "fallbackSet": "Trainingsset",
+    "description": "Tippe zum Umdrehen und sag dann, ob du die Antwort wusstest.",
+    "invalidLink": "Dieser Trainingslink ist ungültig.",
+    "couldNotStart": "Das Training konnte nicht gestartet werden.",
+    "endSession": "Sitzung beenden",
+    "cardPosition": "Karte {{position}} von {{total}}",
+    "progress": "Trainingsfortschritt",
+    "answerGroup": "Kanntest du diese Karte? Beide Antworten speichern das Ergebnis und gehen zur nächsten Karte.",
+    "dontKnow": "Weiß ich nicht",
+    "know": "Weiß ich",
+    "complete": "Training abgeschlossen",
+    "reviewed_one": "Die Karte in diesem Set ist durch und deine Antwort ist gespeichert.",
+    "reviewed_few": "Alle {{count}} Karten in diesem Set sind durch und deine Antworten sind gespeichert.",
+    "reviewed_many": "Alle {{count}} Karten in diesem Set sind durch und deine Antworten sind gespeichert.",
+    "reviewed_other": "Alle {{count}} Karten in diesem Set sind durch und deine Antworten sind gespeichert.",
+    "mistakes_one": "{{count}} Karte mit „Weiß ich nicht“ markiert",
+    "mistakes_few": "{{count}} Karten mit „Weiß ich nicht“ markiert",
+    "mistakes_many": "{{count}} Karten mit „Weiß ich nicht“ markiert",
+    "mistakes_other": "{{count}} Karten mit „Weiß ich nicht“ markiert",
+    "repeatMistakes_one": "Fehler wiederholen ({{count}})",
+    "repeatMistakes_few": "Fehler wiederholen ({{count}})",
+    "repeatMistakes_many": "Fehler wiederholen ({{count}})",
+    "repeatMistakes_other": "Fehler wiederholen ({{count}})",
+    "trainAgain": "Nochmal trainieren",
+    "viewStatistics": "Statistik ansehen",
+    "editSide": "{{side}} bearbeiten",
+    "flashcardLabel": "Karteikarte, zeigt die {{side}}. Zum Umdrehen aktivieren.",
+    "sideFront": "Vorderseite",
+    "sideBack": "Rückseite"
+  },
+  "hint": {
+    "hint": "Hinweis",
+    "nextLetter": "Nächster Buchstabe",
+    "progress": "{{revealed}} / {{limit}}",
+    "first": "Den ersten Buchstaben der Antwort zeigen",
+    "next": "Den nächsten Buchstaben der Antwort zeigen",
+    "done": "{{revealed}} von {{limit}} Buchstaben aufgedeckt"
+  },
+  "statistics": {
+    "title": "Statistik",
+    "signedOutDescription": "Sieh, wie dein Training vorankommt.",
+    "signedOutTitle": "Melde dich an, um deinen Fortschritt zu sehen",
+    "signedOutBody": "Deine Trainingsstatistik wird im Konto gespeichert.",
+    "description": "Der Fortschritt jedes Sets: wie oft eine Karte gezeigt wurde und welche du am häufigsten verfehlst.",
+    "loading": "Statistik wird geladen...",
+    "couldNotLoad": "Die Statistik konnte nicht geladen werden.",
+    "emptyTitle": "Noch keine Statistik",
+    "emptyDescription": "Sobald du ein Set anlegst und damit trainierst, erscheint dein Fortschritt hier.",
+    "learntPercent": "{{percent}} % gelernt",
+    "progressAria": "Fortschritt von {{name}}",
+    "cardsInSet": "Karten im Set",
+    "cardsLearnt": "Gelernte Karten",
+    "cardsShown": "Gezeigt insgesamt",
+    "hardest": "Schwierigste Karten",
+    "hardestHelp": "Sortiert danach, wie oft du „Weiß ich nicht“ gesagt hast.",
+    "sideA": "Seite A",
+    "sideB": "Seite B",
+    "missed": "Verfehlt",
+    "missRate": "Fehlerquote"
+  },
+  "settings": {
+    "title": "Einstellungen",
+    "description": "Leg fest, wie du trainieren möchtest.",
+    "signedOutTitle": "Melde dich an, um die Einstellungen zu ändern",
+    "signedOutBody": "Deine Einstellungen liegen im Konto und gelten auf allen Geräten.",
+    "hideLearned": "Gelernte Wörter ausblenden",
+    "hideLearnedHelp": "Gelernte Karten erscheinen seltener, bleiben aber dabei.",
+    "maxCards": "Höchstens so viele Karten pro Training",
+    "maxCardsHelp": "Begrenzt die Anzahl der Karten in neuen Sitzungen.",
+    "cardsPerSession": "Karten pro Sitzung",
+    "colorSettings": "Farben",
+    "colorScheme": "Farbschema",
+    "deleteAccount": "Konto löschen",
+    "deleteAccountHelp": "Das Konto wird zusammen mit allen Sets und der Statistik gelöscht.",
+    "deleteAccountTitle": "Konto löschen?",
+    "deleteAccountWarning": "Dein Konto, alle Sets, die Karten, die Statistik und die Einstellungen werden endgültig gelöscht. Wenn du die Karten noch brauchst, exportiere sie vorher.",
+    "deleteAccountConfirm": "Gib zur Bestätigung {{email}} ein"
+  },
+  "themes": {
+    "coastal": "Küste",
+    "porcelain": "Porzellan",
+    "mist": "Nebel",
+    "slate": "Schiefer",
+    "espresso": "Espresso",
+    "graphite": "Graphit",
+    "indigo": "Indigo",
+    "midnight": "Mitternacht",
+    "forest": "Wald"
+  },
+  "about": {
+    "title": "Über uns",
+    "description": "Ein einfacher Weg, das zu üben, was du behalten willst.",
+    "recallTitle": "Lernen durch aktives Abrufen",
+    "recall1": "Flashcard Trainer setzt auf aktives Abrufen: Statt etwas immer wieder zu lesen, holst du die Antwort aus dem Gedächtnis.",
+    "recall2": "Leg eigene Sets an, übe in deinem Tempo und nutze die Statistik, um bei dem zu bleiben, das noch Aufmerksamkeit braucht.",
+    "recall3": "Die Anwendung kann das Training mischen, gelernte Karten auf Wunsch seltener zeigen, CSV importieren und exportieren und speichert Konto, Einstellungen und Fortschritt.",
+    "technology": "Technik",
+    "technologyBody": "Flashcard Trainer ist eine Webanwendung mit React, TypeScript, Redux Toolkit und Material UI im Frontend sowie ASP.NET Core Web API, Entity Framework Core, ASP.NET Core Identity, SQL Server und MongoDB im Backend.",
+    "contact": "Kontakt",
+    "email": "E-Mail:"
+  },
+  "legal": {
+    "signUpNotice": "Mit dem Erstellen eines Kontos akzeptierst du die <terms>Nutzungsbedingungen</terms>. Die <privacy>Datenschutzerklärung</privacy> erklärt, wie deine Daten verwendet werden.",
+    "updated": "Stand: 27. Dezember 2026",
+    "privacy": {
+      "title": "Datenschutzerklärung",
+      "sections": [
+        {
+          "title": "Wer für deine Daten verantwortlich ist",
+          "text": [
+            "Flashcard Trainer ist ein kostenloses privates Projekt. Verantwortlicher im Sinne der DSGVO ist Volodymyr Kramar (Vladimir Kramar), Bulgarien. Meine E-Mail-Adresse steht am Ende dieser Seite."
+          ]
+        },
+        {
+          "title": "Welche Daten gespeichert werden",
+          "text": [
+            "Konto: deine E-Mail-Adresse und ein Hash deines Passworts. Wenn du dich mit Google anmeldest, wird statt des Passworts die Kennung deines Google-Kontos gespeichert. Name und Foto aus Google werden nicht gespeichert. Ohne E-Mail-Adresse kann kein Konto erstellt werden.",
+            "Deine Inhalte: Sets, Karten, Trainingsergebnisse und Einstellungen.",
+            "Anfragen zur Registrierung und zum Zurücksetzen des Passworts: Zeitpunkt, IP-Adresse und E-Mail-Adresse. Beim Zurücksetzen des Passworts wird nur ein Hash der E-Mail-Adresse gespeichert.",
+            "Technisches Protokoll: Besuche, neue Registrierungen und Fehler. Ein Eintrag kann die IP-Adresse, den Browser, die Adresse der Seite und, bei einer Registrierung oder wenn du angemeldet bist, deine E-Mail-Adresse enthalten."
+          ]
+        },
+        {
+          "title": "Wofür sie verwendet werden",
+          "text": [
+            "Das Konto und deine Inhalte sind nötig, um den Dienst bereitzustellen, für den du dich registriert hast (Art. 6 Abs. 1 lit. b DSGVO, Erfüllung eines Vertrags).",
+            "IP-Adressen, Anfragen zur Registrierung und zum Zurücksetzen des Passworts und das technische Protokoll dienen dazu, die Website vor Missbrauch zu schützen und Fehler zu finden (Art. 6 Abs. 1 lit. f DSGVO, berechtigtes Interesse).",
+            "Es gibt keine Werbung, kein Profiling und keine automatisierten Entscheidungen. Deine Daten werden nicht verkauft."
+          ]
+        },
+        {
+          "title": "Wo sie gespeichert werden und wer sie erhält",
+          "text": [
+            "SmarterASP.NET (USA) betreibt die Website, die Konten und das technische Protokoll auf Servern in den Niederlanden.",
+            "MongoDB Atlas (USA) speichert Sets, Karten und Einstellungen auf Servern in Deutschland.",
+            "Resend (USA) verschickt die E-Mails mit Bestätigungscodes und Links zum Zurücksetzen des Passworts und erhält dafür deine E-Mail-Adresse.",
+            "Google (USA) stellt die Schaltfläche für die Anmeldung mit Google bereit. Wenn du das Fenster zur Anmeldung oder Registrierung öffnest, erhält Google deine IP-Adresse.",
+            "Wenn eines dieser Unternehmen Daten in den USA verarbeitet, beruht die Übermittlung auf dem EU-U.S. Data Privacy Framework oder auf den Standardvertragsklauseln der Europäischen Kommission."
+          ]
+        },
+        {
+          "title": "Wie lange sie gespeichert werden",
+          "text": [
+            "Das Konto und deine Inhalte werden gespeichert, bis du sie löschst. Du kannst das Konto jederzeit in den Einstellungen löschen. Damit werden auch alle Sets, Karten, Trainingsergebnisse und Einstellungen gelöscht.",
+            "Anfragen zur Registrierung und zum Zurücksetzen des Passworts werden nach etwa 30 Tagen gelöscht, auch wenn du das Konto früher löschst: Sie begrenzen die Zahl der E-Mails, die die Website verschickt.",
+            "Das technische Protokoll wird so lange gespeichert, wie es für den Schutz der Website und die Fehlersuche nötig ist."
+          ]
+        },
+        {
+          "title": "Cookies und Browserspeicher",
+          "text": [
+            "Die Website setzt ein einziges Cookie. Es hält dich einen Tag lang angemeldet und dient keinem anderen Zweck.",
+            "Im Browserspeicher liegen die Sprache, das Farbschema, ein Vermerk, dass du angemeldet bist, und ein nicht beendetes Training.",
+            "Es gibt keine Werbe- oder Analyse-Cookies. Google kann eigene Cookies setzen, wenn du dich mit Google anmeldest."
+          ]
+        },
+        {
+          "title": "Deine Rechte",
+          "text": [
+            "Du kannst dein Konto jederzeit selbst löschen und deine Karten in eine CSV-Datei exportieren. Du kannst außerdem eine Kopie deiner Daten in einem maschinenlesbaren Format verlangen, sie berichtigen oder ihre Verarbeitung einschränken lassen.",
+            "Du hast nach der DSGVO weitere Rechte, zum Beispiel der Nutzung deiner Daten zu widersprechen und dich an eine Datenschutzbehörde zu wenden."
+          ]
+        },
+        {
+          "title": "Änderungen",
+          "text": [
+            "Wenn sich diese Erklärung ändert, erscheinen die neue Fassung und ihr Datum auf dieser Seite."
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "title": "Nutzungs\u00adbedingungen",
+      "sections": [
+        {
+          "title": "Der Dienst",
+          "text": [
+            "Flashcard Trainer ist ein kostenloses privates Projekt von Volodymyr Kramar (Vladimir Kramar), Bulgarien. Mit dem Erstellen eines Kontos akzeptierst du diese Bedingungen."
+          ]
+        },
+        {
+          "title": "Dein Konto",
+          "text": [
+            "Halte dein Passwort geheim.",
+            "Du kannst den Dienst jederzeit verlassen und das Konto in den Einstellungen löschen."
+          ]
+        },
+        {
+          "title": "Deine Inhalte",
+          "text": [
+            "Deine Sets und Karten bleiben deine. Andere Nutzer können sie nicht sehen. Ich speichere und verarbeite sie nur, um den Dienst bereitzustellen.",
+            "Füge nur Material hinzu, das du verwenden darfst."
+          ]
+        },
+        {
+          "title": "Was nicht erlaubt ist",
+          "text": [
+            "Speichere keine rechtswidrigen Inhalte, greife die Website nicht an und überlaste sie nicht, umgehe ihre Grenzen nicht und versuche nicht, auf fremde Konten zuzugreifen. Ein Konto, das gegen diese Regeln verstößt, kann geschlossen werden.",
+            "Um rechtswidrige Inhalte oder einen anderen Verstoß zu melden, schreib an die Adresse am Ende dieser Seite."
+          ]
+        },
+        {
+          "title": "Verfügbarkeit",
+          "text": [
+            "Der Dienst wird so angeboten, wie er ist. Er ist im laufenden Betrieb, und Ausfälle sind theoretisch möglich. Die Textmenge in einem Konto ist begrenzt.",
+            "Du kannst wichtige Sets in eine CSV-Datei exportieren, damit du eine eigene Kopie hast."
+          ]
+        },
+        {
+          "title": "Haftung",
+          "text": [
+            "Soweit das Gesetz es erlaubt, hafte ich nicht für verlorene Daten oder andere Schäden durch die Nutzung des Dienstes. Eine Haftung, die gesetzlich nicht ausgeschlossen werden kann, und deine Rechte als Verbraucher bleiben davon unberührt."
+          ]
+        },
+        {
+          "title": "Anwendbares Recht",
+          "text": [
+            "Es gilt bulgarisches Recht. Wenn du Verbraucher in einem anderen Land bist, behältst du den Schutz der zwingenden Vorschriften dieses Landes."
+          ]
+        },
+        {
+          "title": "Änderungen",
+          "text": [
+            "Wenn sich diese Bedingungen ändern, erscheinen die neue Fassung und ihr Datum auf dieser Seite."
+          ]
+        }
+      ]
+    }
+  },
+  "auth": {
+    "signInTitle": "Anmelden",
+    "signUpTitle": "Registrieren",
+    "email": "E-Mail",
+    "password": "Passwort",
+    "confirmPassword": "Passwort bestätigen",
+    "verificationCode": "Bestätigungscode",
+    "codeHelper": "Gib den dreistelligen Code aus der E-Mail ein.",
+    "codeExpires": "Der Code läuft in {{time}} ab.",
+    "alreadyHave": "Du hast schon ein Konto?",
+    "dontHave": "Noch kein Konto?",
+    "sendCode": "Code senden",
+    "resendCode": "Code erneut senden",
+    "blockedTitle": "Registrierung gesperrt",
+    "codeExpired": "Dieser Code ist abgelaufen. Fordere einen neuen an.",
+    "emailRequired": "E-Mail ist erforderlich.",
+    "emailTooShort": "Die E-Mail muss mindestens {{min}} Zeichen lang sein.",
+    "emailTooLong": "Die E-Mail darf höchstens {{max}} Zeichen lang sein.",
+    "emailInvalid": "Gib eine gültige E-Mail-Adresse ein.",
+    "passwordRequired": "Passwort ist erforderlich.",
+    "passwordTooShort": "Mindestens {{min}} Zeichen.",
+    "passwordTooLong": "Das Passwort darf höchstens {{max}} Zeichen lang sein.",
+    "confirmRequired": "Bitte bestätige dein Passwort.",
+    "passwordMismatch": "Die Passwörter stimmen nicht überein.",
+    "codeRequired": "Gib den Bestätigungscode ein.",
+    "codeDigits": "Gib den dreistelligen Code ein.",
+    "googleButton": "Mit Google fortfahren",
+    "googleNotConfigured": "Google-Anmeldung ist nicht eingerichtet.",
+    "googleUnavailable": "Google-Anmeldung konnte nicht geladen werden. Bitte erneut versuchen.",
+    "googleInvalidToken": "Die Google-Anmeldung ist abgelaufen oder ungültig. Bitte erneut versuchen.",
+    "googleEmailAlreadyRegistered": "Diese E-Mail ist bereits registriert. Melde dich mit deinem Passwort an.",
+    "googleTryAgain": "Bitte versuchen Sie es in Kürze erneut.",
+    "googleCreateFailed": "Google-Konto konnte nicht erstellt oder verknüpft werden.",
+    "googleSignInFailed": "Google-Anmeldung fehlgeschlagen. Bitte erneut versuchen.",
+    "or": "oder",
+    "forgotPassword": "Passwort vergessen?",
+    "resetPassword": "Passwort zurücksetzen",
+    "forgotHelp": "Gib deine E-Mail-Adresse ein. Falls ein Konto mit Passwort besteht, senden wir dir einen Link zum Zurücksetzen.",
+    "forgotDone": "Falls für diese E-Mail ein Konto mit Passwort besteht, erhältst du bald einen Link. Prüfe auch den Spamordner.",
+    "resetHelp": "Lege ein neues Passwort für Flashcard Trainer fest.",
+    "resetDone": "Das Passwort wurde geändert. Du kannst dich jetzt anmelden.",
+    "newPassword": "Neues Passwort",
+    "savePassword": "Passwort speichern",
+    "sendResetLink": "Link senden",
+    "resetInvalid": "Dieser Link ist ungültig oder abgelaufen. Fordere einen neuen an.",
+    "tooManyRequests": "Zu viele Anfragen. Bitte versuche es später erneut.",
+    "recoveryFailed": "Die Anfrage konnte nicht abgeschlossen werden. Bitte erneut versuchen.",
+    "passwordSize": "Das Passwort muss zwischen {{min}} und {{max}} Zeichen lang sein.",
+    "emailQuotaReached": "Das tägliche E-Mail-Limit ist erreicht. Bitte versuche es später erneut.",
+    "registrationBlocked": "Zu viele Registrierungsversuche. Bitte versuche es in einer Stunde erneut.",
+    "emailAlreadyRegistered": "Mit dieser E-Mail gibt es bereits ein Konto.",
+    "tooManyCodes": "Zu viele falsche Codes. Fordere einen neuen an.",
+    "requestNewCode": "Fordere einen neuen Bestätigungscode an.",
+    "codeIncorrect_one": "Falscher Code. Noch {{count}} Versuch.",
+    "codeIncorrect_few": "Falscher Code. Noch {{count}} Versuche.",
+    "codeIncorrect_many": "Falscher Code. Noch {{count}} Versuche.",
+    "codeIncorrect_other": "Falscher Code. Noch {{count}} Versuche."
+  },
+  "notices": {
+    "setSaved": "Set gespeichert.",
+    "setRemoved": "Set entfernt.",
+    "imported_one": "{{count}} Karte importiert.",
+    "imported_few": "{{count}} Karten importiert.",
+    "imported_many": "{{count}} Karten importiert.",
+    "imported_other": "{{count}} Karten importiert."
+  },
+  "errors": {
+    "generic": "Etwas ist schiefgelaufen. Bitte versuch es noch einmal.",
+    "network": "Der Server ist nicht erreichbar. Bitte prüfe deine Verbindung.",
+    "sendCode": "Die E-Mail mit dem Code konnte nicht gesendet werden.",
+    "createAccount": "Das Konto konnte nicht erstellt werden.",
+    "signIn": "Die Anmeldung ist fehlgeschlagen.",
+    "authenticationFailed": "Anmeldung fehlgeschlagen.",
+    "loadAccount": "Das Konto konnte nicht geladen werden.",
+    "loadSets": "Die Sets konnten nicht geladen werden.",
+    "loadSet": "Dieses Set konnte nicht geladen werden.",
+    "createSet": "Das Set konnte nicht erstellt werden.",
+    "removeSet": "Das Set konnte nicht entfernt werden.",
+    "importCards": "Die Karten konnten nicht importiert werden.",
+    "refreshStorage": "Der belegte Speicher konnte nicht aktualisiert werden.",
+    "exportSet": "Das Set konnte nicht exportiert werden.",
+    "noCards": "In diesem Set sind noch keine Karten. Füg welche hinzu, bevor du trainierst.",
+    "startTraining": "Das Training für dieses Set konnte nicht gestartet werden.",
+    "saveCard": "Diese Karte konnte nicht gespeichert werden.",
+    "answerCard": "Die Antwort konnte nicht gespeichert werden.",
+    "saveScheme": "Das Farbschema konnte nicht gespeichert werden.",
+    "savePreferences": "Die Trainingseinstellungen konnten nicht gespeichert werden.",
+    "saveSessionLimit": "Das Sitzungslimit konnte nicht gespeichert werden.",
+    "saveSettings": "Die Einstellungen konnten nicht gespeichert werden.",
+    "loadStatistics": "Die Statistik konnte nicht geladen werden.",
+    "duplicateFront": "Eine Karte mit der Vorderseite „{{front}}“ gibt es in diesem Set schon.",
+    "accountLimit": "Dieses Konto ist auf {{limit, number}} Zeichen begrenzt. Mit dieser Änderung wären es {{used, number}}.",
+    "cardNotFound": "Diese Karte wurde nicht gefunden.",
+    "deleteAccount": "Das Konto konnte nicht gelöscht werden. Bitte versuche es noch einmal."
+  }
+}

@@ -1,0 +1,27 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <Description>Core business logic for Flashcard Trainer.</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="KramarDev.FlashcardTrainer.UnitTests" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\KramarDev.FlashcardTrainer.IBIZ.Core\KramarDev.FlashcardTrainer.IBIZ.Core.csproj" />
+    <ProjectReference Include="..\KramarDev.FlashcardTrainer.IDAL.Auth\KramarDev.FlashcardTrainer.IDAL.Auth.csproj" />
+    <ProjectReference Include="..\KramarDev.FlashcardTrainer.IDAL.Learning\KramarDev.FlashcardTrainer.IDAL.Learning.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Google.Apis.Auth" />
+    <PackageReference Include="Microsoft.Extensions.Identity.Stores" />
+    <PackageReference Include="Resend" />
+    <PackageReference Include="System.IdentityModel.Tokens.Jwt" />
+    <!-- GHSA-jhxf-6qff-p2jg: Microsoft.IdentityModel.Tokens still requests
+         Microsoft.Bcl.Cryptography >= 10.0.2, so the patched 10.0.16 is pinned here. -->
+    <PackageReference Include="Microsoft.Bcl.Cryptography" />
+  </ItemGroup>
+
+</Project>

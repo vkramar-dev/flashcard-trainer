@@ -1,0 +1,33 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" />
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" />
+    <!-- GHSA-jhxf-6qff-p2jg: Microsoft.IdentityModel.Tokens still requests
+         Microsoft.Bcl.Cryptography >= 10.0.2, so the patched 10.0.16 is pinned here. -->
+    <PackageReference Include="Microsoft.Bcl.Cryptography" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\KramarDev.FlashcardTrainer.BIZ.Core\KramarDev.FlashcardTrainer.BIZ.Core.csproj" />
+    <ProjectReference Include="..\KramarDev.FlashcardTrainer.DAL.Auth\KramarDev.FlashcardTrainer.DAL.Auth.csproj" />
+    <ProjectReference Include="..\KramarDev.FlashcardTrainer.DAL.Learning\KramarDev.FlashcardTrainer.DAL.Learning.csproj" />
+    <ProjectReference Include="..\KramarDev.FlashcardTrainer.IBIZ.Core\KramarDev.FlashcardTrainer.IBIZ.Core.csproj" />
+    <ProjectReference Include="..\KramarDev.FlashcardTrainer.IDAL.Auth\KramarDev.FlashcardTrainer.IDAL.Auth.csproj" />
+    <ProjectReference Include="..\KramarDev.FlashcardTrainer.IDAL.Learning\KramarDev.FlashcardTrainer.IDAL.Learning.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="KramarDev.LogPlatform.LogClient">
+      <HintPath>Lib\KramarDev.LogPlatform.LogClient.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Models\" />
+  </ItemGroup>
+
+</Project>

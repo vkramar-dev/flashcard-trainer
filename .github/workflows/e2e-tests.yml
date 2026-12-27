@@ -1,0 +1,87 @@
+name: End-to-End Tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  e2e-tests:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+
+    strategy:
+      fail-fast: false
+      matrix:
+        browser: [chromium, firefox, webkit]
+
+    permissions:
+      contents: read
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Check Docker
+        run: |
+          docker --version
+          docker compose version
+
+      - name: Generate test configuration
+        run: |
+          sql_password="E2e!$(openssl rand -hex 24)"
+          jwt_token_key="$(openssl rand -hex 32)"
+          user_password_1="Test!1$(openssl rand -hex 12)"
+          user_password_2="Test!2$(openssl rand -hex 12)"
+
+          echo "::add-mask::$sql_password"
+          echo "::add-mask::$jwt_token_key"
+          echo "::add-mask::$user_password_1"
+          echo "::add-mask::$user_password_2"
+
+          echo "MSSQL_SA_PASSWORD=$sql_password" >> "$GITHUB_ENV"
+          echo "JWT_TOKEN_KEY=$jwt_token_key" >> "$GITHUB_ENV"
+          echo "TEST_USER_PASSWORD_1=$user_password_1" >> "$GITHUB_ENV"
+          echo "TEST_USER_PASSWORD_2=$user_password_2" >> "$GITHUB_ENV"
+
+      # Waits until the databases, the backend, and the frontend are ready.
+      - name: Start application
+        run: docker compose -f docker-compose.e2e.yml up -d --build --wait --wait-timeout 300
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+
+      - name: Install E2E dependencies
+        working-directory: e2e-tests
+        run: npm ci
+
+      - name: Install Playwright browsers
+        working-directory: e2e-tests
+        run: npx playwright install --with-deps ${{ matrix.browser }}
+
+      - name: Check Playwright
+        working-directory: e2e-tests
+        run: npx playwright --version
+
+      - name: Run E2E tests
+        working-directory: e2e-tests
+        run: npx playwright test --project=${{ matrix.browser }}
+
+      - name: Upload Playwright report
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: playwright-report-${{ matrix.browser }}
+          path: e2e-tests/playwright-report/
+          retention-days: 7
+          
+      - name: Show logs on failure
+        if: failure()
+        run: docker compose -f docker-compose.e2e.yml logs
+
+      - name: Cleanup
+        if: always()
+        run: docker compose -f docker-compose.e2e.yml down -v

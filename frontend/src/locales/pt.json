@@ -1,0 +1,466 @@
+{
+  "app": {
+    "documentTitle": "Treino de cartões grátis – sem anúncios nem subscrição",
+    "name": "Flashcard Trainer"
+  },
+  "common": {
+    "cancel": "Cancelar",
+    "save": "Guardar",
+    "saving": "A guardar...",
+    "confirm": "Confirmar",
+    "remove": "Remover",
+    "discard": "Descartar",
+    "back": "Voltar",
+    "backToSets": "Voltar aos conjuntos",
+    "retry": "Tentar novamente",
+    "loading": "A carregar...",
+    "somethingWentWrong": "Algo correu mal",
+    "unknown": "desconhecido",
+    "ok": "OK",
+    "front": "Frente",
+    "backSide": "Verso",
+    "next": "Seguinte",
+    "all": "Todos",
+    "addCard": "Adicionar cartão",
+    "cards": "Cartões"
+  },
+  "nav": {
+    "home": "Início",
+    "statistics": "Estatísticas",
+    "settings": "Definições",
+    "about": "Acerca de",
+    "signIn": "Entrar",
+    "signUp": "Criar conta",
+    "signOut": "Sair",
+    "openMenu": "Abrir o menu",
+    "main": "Navegação principal",
+    "language": "Idioma"
+  },
+  "footer": {
+    "storageUsed": "Espaço usado:",
+    "storageUsedAria": "Espaço usado",
+    "usedCharacters": "{{used}} de {{limit}} caracteres usados"
+  },
+  "home": {
+    "checkingSession": "A verificar a sessão...",
+    "yourSets": "Os seus conjuntos",
+    "startOrCreate": "Treine com um conjunto ou crie um novo.",
+    "newSet": "Novo conjunto",
+    "loadingSets": "A carregar os conjuntos...",
+    "couldNotLoad": "Não foi possível carregar os conjuntos.",
+    "couldNotStart": "Não foi possível iniciar o treino.",
+    "removeTitle": "Remover este conjunto?",
+    "removeDescription_one": "«{{name}}» e o respetivo cartão serão eliminados de forma permanente, incluindo o progresso.",
+    "removeDescription_few": "«{{name}}» e os {{count}} cartões serão eliminados de forma permanente, incluindo o progresso.",
+    "removeDescription_many": "«{{name}}» e os {{count}} cartões serão eliminados de forma permanente, incluindo o progresso.",
+    "removeDescription_other": "«{{name}}» e os {{count}} cartões serão eliminados de forma permanente, incluindo o progresso.",
+    "heroTitle": "Aprenda com cartões",
+    "heroSubtitle": "Crie conjuntos, treine e continue em qualquer dispositivo.",
+    "heroFree": "100% grátis · Sem anúncios · Sem subscrição",
+    "createAccount": "Criar conta",
+    "signIn": "Entrar",
+    "highlightCreate": "Crie cartões ou importe-os de um ficheiro CSV",
+    "highlightTrack": "Acompanhe o que já sabe e o que ainda precisa de prática",
+    "highlightResume": "Continue exatamente de onde parou",
+    "emptyTitle": "Crie o seu primeiro conjunto",
+    "emptyDescription": "Adicione cartões e comece a treinar em poucos minutos.",
+    "createFirst": "Criar o primeiro conjunto",
+    "importLater": "Pode importar cartões depois de criar o conjunto.",
+    "newHere": "É a primeira vez?"
+  },
+  "sets": {
+    "actionsFor": "Ações para {{name}}",
+    "startTraining": "Começar a treinar {{name}}",
+    "start": "Começar",
+    "viewCards": "Ver cartões",
+    "addEdit": "Editar",
+    "import": "Importar",
+    "export": "Exportar",
+    "statistics": "Estatísticas",
+    "remove": "Remover",
+    "modified": "Alterado: {{date}}",
+    "lastTrained": "Último treino: {{date}}",
+    "cardCount_one": "{{count}} cartão",
+    "cardCount_few": "{{count}} cartões",
+    "cardCount_many": "{{count}} cartões",
+    "cardCount_other": "{{count}} cartões",
+    "loadingCards": "A carregar os cartões...",
+    "setNotFound": "Não foi possível encontrar este conjunto.",
+    "noCardsTitle": "Este conjunto ainda não tem cartões.",
+    "noCardsDescription": "Os cartões que adicionar ao editar o conjunto aparecem aqui.",
+    "viewAria": "Vista dos cartões",
+    "tiles": "Grelha",
+    "list": "Lista"
+  },
+  "edit": {
+    "titleNew": "Novo conjunto",
+    "titleEdit": "Editar conjunto",
+    "description": "Os cartões só ficam guardados quando grava. As linhas vazias são ignoradas.",
+    "loading": "A carregar este conjunto...",
+    "setName": "Nome do conjunto",
+    "nameRequired": "Indique um nome para este conjunto.",
+    "nameTooLong": "O nome não pode ter mais de {{max}} caracteres.",
+    "frontRequired": "Indique a frente.",
+    "frontTooLong": "A frente não pode ter mais de {{max}} caracteres.",
+    "backTooLong": "O verso não pode ter mais de {{max}} caracteres.",
+    "everyCardNeedsFront": "Cada cartão precisa de uma frente.",
+    "duplicateFront": "Já existe um cartão com esta frente neste conjunto.",
+    "removeCard": "Remover o cartão {{number}}",
+    "discardTitle": "Descartar as alterações por guardar?",
+    "discardDescription": "Tem alterações que ainda não foram guardadas. Se sair agora, perde-as."
+  },
+  "import": {
+    "title": "Importar cartões para {{name}}",
+    "titlePlain": "Importar cartões",
+    "help": "Escolha um ficheiro CSV com um cartão por linha: a primeira coluna é a frente e a segunda é o verso. O verso pode ficar vazio. Exemplo:",
+    "chooseFile": "Escolher ficheiro CSV",
+    "ready_one": "— {{count}} cartão pronto a importar",
+    "ready_few": "— {{count}} cartões prontos a importar",
+    "ready_many": "— {{count}} cartões prontos a importar",
+    "ready_other": "— {{count}} cartões prontos a importar",
+    "how": "Como devem ser adicionados os cartões?",
+    "append": "Acrescentar aos cartões existentes",
+    "replace": "Substituir todos os cartões existentes",
+    "replaceWarning_one": "O cartão existente neste conjunto será eliminado, juntamente com o progresso.",
+    "replaceWarning_few": "Os {{count}} cartões existentes neste conjunto serão eliminados, juntamente com o progresso.",
+    "replaceWarning_many": "Os {{count}} cartões existentes neste conjunto serão eliminados, juntamente com o progresso.",
+    "replaceWarning_other": "Os {{count}} cartões existentes neste conjunto serão eliminados, juntamente com o progresso.",
+    "importing": "A importar...",
+    "import": "Importar",
+    "unreadable": "Não foi possível ler o ficheiro. Escolha um CSV válido.",
+    "quoteStart": "Um valor entre aspas tem de começar no início da coluna.",
+    "unclosed": "O ficheiro contém um valor entre aspas que não foi fechado.",
+    "emptyFile": "O ficheiro não contém cartões.",
+    "noValidRows": "Não foram encontradas linhas válidas. Cada linha precisa de uma frente com, no máximo, {{frontMax}} caracteres. O verso pode ficar vazio e ter, no máximo, {{backMax}} caracteres.",
+    "invalidRows_one": "A linha {{rows}} precisa de uma frente com, no máximo, {{frontMax}} caracteres. O verso pode ficar vazio e ter, no máximo, {{backMax}} caracteres.",
+    "invalidRows_few": "As linhas {{rows}} precisam de uma frente com, no máximo, {{frontMax}} caracteres. O verso pode ficar vazio e ter, no máximo, {{backMax}} caracteres.",
+    "invalidRows_many": "As linhas {{rows}} precisam de uma frente com, no máximo, {{frontMax}} caracteres. O verso pode ficar vazio e ter, no máximo, {{backMax}} caracteres.",
+    "invalidRows_other": "As linhas {{rows}} precisam de uma frente com, no máximo, {{frontMax}} caracteres. O verso pode ficar vazio e ter, no máximo, {{backMax}} caracteres."
+  },
+  "training": {
+    "title": "Treino",
+    "fallbackSet": "Conjunto de treino",
+    "description": "Toque para virar e depois indique se sabia a resposta.",
+    "invalidLink": "Esta ligação de treino não é válida.",
+    "couldNotStart": "Não foi possível iniciar o treino.",
+    "endSession": "Terminar sessão",
+    "cardPosition": "Cartão {{position}} de {{total}}",
+    "progress": "Progresso do treino",
+    "answerGroup": "Sabia este cartão? Qualquer uma das respostas guarda o resultado e avança para o seguinte.",
+    "dontKnow": "Não sei",
+    "know": "Sei",
+    "complete": "Treino concluído",
+    "reviewed_one": "O cartão deste conjunto foi revisto e a resposta ficou guardada.",
+    "reviewed_few": "Os {{count}} cartões deste conjunto foram revistos e as respostas ficaram guardadas.",
+    "reviewed_many": "Os {{count}} cartões deste conjunto foram revistos e as respostas ficaram guardadas.",
+    "reviewed_other": "Os {{count}} cartões deste conjunto foram revistos e as respostas ficaram guardadas.",
+    "mistakes_one": "{{count}} cartão marcado como «Não sei»",
+    "mistakes_few": "{{count}} cartões marcados como «Não sei»",
+    "mistakes_many": "{{count}} cartões marcados como «Não sei»",
+    "mistakes_other": "{{count}} cartões marcados como «Não sei»",
+    "repeatMistakes_one": "Repetir o erro ({{count}})",
+    "repeatMistakes_few": "Repetir os erros ({{count}})",
+    "repeatMistakes_many": "Repetir os erros ({{count}})",
+    "repeatMistakes_other": "Repetir os erros ({{count}})",
+    "trainAgain": "Treinar outra vez",
+    "viewStatistics": "Ver estatísticas",
+    "editSide": "Editar {{side}}",
+    "flashcardLabel": "Cartão, a mostrar {{side}}. Ative para virar.",
+    "sideFront": "a frente",
+    "sideBack": "o verso"
+  },
+  "hint": {
+    "hint": "Dica",
+    "nextLetter": "Letra seguinte",
+    "progress": "{{revealed}} / {{limit}}",
+    "first": "Mostrar a primeira letra da resposta",
+    "next": "Mostrar a letra seguinte da resposta",
+    "done": "{{revealed}} de {{limit}} letras reveladas"
+  },
+  "statistics": {
+    "title": "Estatísticas",
+    "signedOutDescription": "Veja como está a correr o treino.",
+    "signedOutTitle": "Entre para ver o seu progresso",
+    "signedOutBody": "As estatísticas de treino ficam guardadas na conta.",
+    "description": "O progresso de cada conjunto, incluindo a frequência com que cada cartão foi mostrado e os que falha mais.",
+    "loading": "A carregar as estatísticas...",
+    "couldNotLoad": "Não foi possível carregar as estatísticas.",
+    "emptyTitle": "Ainda não há estatísticas",
+    "emptyDescription": "Quando criar um conjunto e treinar com ele, o progresso aparece aqui.",
+    "learntPercent": "{{percent}}% aprendidos",
+    "progressAria": "Progresso de {{name}}",
+    "cardsInSet": "Cartões no conjunto",
+    "cardsLearnt": "Cartões aprendidos",
+    "cardsShown": "Total de apresentações",
+    "hardest": "Cartões mais difíceis",
+    "hardestHelp": "Ordenados pelo número de vezes que respondeu «Não sei».",
+    "sideA": "Lado A",
+    "sideB": "Lado B",
+    "missed": "Falhas",
+    "missRate": "Taxa de falhas"
+  },
+  "settings": {
+    "title": "Definições",
+    "description": "Faça a gestão das preferências de treino.",
+    "signedOutTitle": "Entre para gerir as definições",
+    "signedOutBody": "As preferências ficam na conta e acompanham-no em todos os dispositivos.",
+    "hideLearned": "Ocultar palavras aprendidas",
+    "hideLearnedHelp": "Os cartões aprendidos aparecem com menos frequência, mas continuam incluídos.",
+    "maxCards": "Máximo de cartões por sessão",
+    "maxCardsHelp": "Limita o número de cartões nas sessões novas.",
+    "cardsPerSession": "Cartões por sessão",
+    "colorSettings": "Cores",
+    "colorScheme": "Esquema de cores",
+    "deleteAccount": "Eliminar conta",
+    "deleteAccountHelp": "A conta é eliminada com todos os conjuntos e as estatísticas.",
+    "deleteAccountTitle": "Eliminar a sua conta?",
+    "deleteAccountWarning": "A sua conta, todos os conjuntos, os cartões, as estatísticas e as definições serão eliminados para sempre. Se ainda precisar dos cartões, exporte-os primeiro.",
+    "deleteAccountConfirm": "Para confirmar, introduza {{email}}"
+  },
+  "themes": {
+    "coastal": "Litoral",
+    "porcelain": "Porcelana",
+    "mist": "Neblina",
+    "slate": "Ardósia",
+    "espresso": "Expresso",
+    "graphite": "Grafite",
+    "indigo": "Índigo",
+    "midnight": "Meia-noite",
+    "forest": "Floresta"
+  },
+  "about": {
+    "title": "Acerca de",
+    "description": "Uma forma simples de praticar o que quer lembrar.",
+    "recallTitle": "Aprender por recuperação ativa",
+    "recall1": "O Flashcard Trainer assenta na recuperação ativa: em vez de reler, tenta trazer a resposta da memória.",
+    "recall2": "Crie os seus conjuntos, pratique ao seu ritmo e use as estatísticas para voltar ao que ainda precisa de atenção.",
+    "recall3": "A aplicação permite treino aleatório, mostrar com menos frequência os cartões aprendidos, importar e exportar CSV, e guardar a conta com as definições e o progresso.",
+    "technology": "Tecnologia",
+    "technologyBody": "O Flashcard Trainer é uma aplicação web feita com React, TypeScript, Redux Toolkit e Material UI no cliente, e com ASP.NET Core Web API, Entity Framework Core, ASP.NET Core Identity, SQL Server e MongoDB no servidor.",
+    "contact": "Contacto",
+    "email": "E-mail:"
+  },
+  "legal": {
+    "signUpNotice": "Ao criar uma conta, aceita os <terms>Termos de utilização</terms>. A <privacy>Política de privacidade</privacy> explica como os seus dados são usados.",
+    "updated": "Última atualização: 27 de dezembro de 2026",
+    "privacy": {
+      "title": "Política de privacidade",
+      "sections": [
+        {
+          "title": "Quem é responsável pelos seus dados",
+          "text": [
+            "O Flashcard Trainer é um projeto pessoal gratuito. O responsável pelo tratamento é Volodymyr Kramar (Vladimir Kramar), Bulgária. O meu endereço de email está no fim desta página."
+          ]
+        },
+        {
+          "title": "Que dados são guardados",
+          "text": [
+            "Conta: o seu email e um hash da palavra-passe. Se iniciar sessão com o Google, é guardado o identificador da sua conta Google em vez da palavra-passe. O nome e a fotografia do Google não são guardados. Não é possível criar uma conta sem email.",
+            "O seu conteúdo: conjuntos, cartões, resultados dos treinos e definições.",
+            "Pedidos de registo e de reposição da palavra-passe: a hora, o endereço IP e o email. Na reposição da palavra-passe só é guardado um hash do email.",
+            "Registo técnico: visitas, novos registos e erros. Uma entrada pode conter o endereço IP, o navegador, o endereço da página e, num registo ou se tiver sessão iniciada, o seu email."
+          ]
+        },
+        {
+          "title": "Para que são usados",
+          "text": [
+            "A conta e o seu conteúdo são necessários para prestar o serviço em que se registou (artigo 6.º, n.º 1, alínea b), do RGPD, execução de um contrato).",
+            "Os endereços IP, os pedidos de registo e de reposição da palavra-passe e o registo técnico servem para proteger o site contra abusos e encontrar erros (artigo 6.º, n.º 1, alínea f), do RGPD, interesse legítimo).",
+            "Não há publicidade, definição de perfis nem decisões automatizadas. Os seus dados não são vendidos."
+          ]
+        },
+        {
+          "title": "Onde são guardados e quem os recebe",
+          "text": [
+            "A SmarterASP.NET (EUA) aloja o site, as contas e o registo técnico em servidores nos Países Baixos.",
+            "O MongoDB Atlas (EUA) guarda os conjuntos, os cartões e as definições em servidores na Alemanha.",
+            "A Resend (EUA) envia os emails com os códigos de verificação e as ligações para repor a palavra-passe e recebe para isso o seu email.",
+            "A Google (EUA) fornece o botão de início de sessão com o Google. Quando abre a janela de início de sessão ou de registo, a Google recebe o seu endereço IP.",
+            "Se uma destas empresas tratar dados nos EUA, a transferência baseia-se no EU-U.S. Data Privacy Framework ou nas cláusulas contratuais-tipo da Comissão Europeia."
+          ]
+        },
+        {
+          "title": "Durante quanto tempo são guardados",
+          "text": [
+            "A conta e o seu conteúdo são guardados até os eliminar. Pode eliminar a conta nas definições a qualquer momento. Com ela são eliminados todos os conjuntos, cartões, resultados dos treinos e definições.",
+            "Os pedidos de registo e de reposição da palavra-passe são eliminados ao fim de cerca de 30 dias, mesmo que elimine a conta antes: servem para limitar o número de emails que o site envia.",
+            "O registo técnico é guardado enquanto for necessário para proteger o site e encontrar erros."
+          ]
+        },
+        {
+          "title": "Cookies e armazenamento do navegador",
+          "text": [
+            "O site usa um único cookie. Mantém a sua sessão iniciada durante um dia e não serve para mais nada.",
+            "O armazenamento do navegador guarda o idioma, o tema, uma marca de que tem sessão iniciada e o treino por terminar.",
+            "Não há cookies de publicidade nem de análise. A Google pode definir os seus próprios cookies quando inicia sessão com o Google."
+          ]
+        },
+        {
+          "title": "Os seus direitos",
+          "text": [
+            "Pode eliminar a sua conta e exportar os seus cartões para um ficheiro CSV a qualquer momento. Também pode pedir uma cópia dos seus dados num formato de leitura automática, corrigi-los ou limitar a sua utilização.",
+            "Tem ainda outros direitos ao abrigo do RGPD, incluindo opor-se à utilização dos seus dados e contactar uma autoridade de proteção de dados."
+          ]
+        },
+        {
+          "title": "Alterações",
+          "text": [
+            "Se esta política mudar, a nova versão e a sua data aparecerão nesta página."
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "title": "Termos de utilização",
+      "sections": [
+        {
+          "title": "O serviço",
+          "text": [
+            "O Flashcard Trainer é um projeto pessoal gratuito de Volodymyr Kramar (Vladimir Kramar), Bulgária. Ao criar uma conta, aceita estes termos."
+          ]
+        },
+        {
+          "title": "A sua conta",
+          "text": [
+            "Mantenha a sua palavra-passe em segredo.",
+            "Pode deixar de usar o serviço a qualquer momento e eliminar a conta nas definições."
+          ]
+        },
+        {
+          "title": "O seu conteúdo",
+          "text": [
+            "Os seus conjuntos e cartões continuam a ser seus. Os outros utilizadores não os podem ver. Só os guardo e trato para prestar o serviço.",
+            "Adicione apenas material que tenha o direito de usar."
+          ]
+        },
+        {
+          "title": "O que não é permitido",
+          "text": [
+            "Não guarde conteúdo ilegal, não ataque nem sobrecarregue o site, não contorne os seus limites nem tente aceder a contas de outras pessoas. Uma conta que viole estas regras pode ser encerrada.",
+            "Para denunciar conteúdo ilegal ou outra violação, escreva para o endereço no fim desta página."
+          ]
+        },
+        {
+          "title": "Disponibilidade",
+          "text": [
+            "O serviço é prestado tal como está. É um serviço em funcionamento e, em teoria, pode haver interrupções. A quantidade de texto numa conta é limitada.",
+            "Pode exportar os conjuntos importantes para um ficheiro CSV, para ter a sua própria cópia."
+          ]
+        },
+        {
+          "title": "Responsabilidade",
+          "text": [
+            "Na medida em que a lei o permita, não me responsabilizo por dados perdidos nem por outros danos causados pela utilização do serviço. Isto não limita a responsabilidade que não pode ser excluída por lei nem os seus direitos como consumidor."
+          ]
+        },
+        {
+          "title": "Lei aplicável",
+          "text": [
+            "Aplica-se a lei búlgara. Se for consumidor noutro país, mantém a proteção das normas imperativas desse país."
+          ]
+        },
+        {
+          "title": "Alterações",
+          "text": [
+            "Se estes termos mudarem, a nova versão e a sua data aparecerão nesta página."
+          ]
+        }
+      ]
+    }
+  },
+  "auth": {
+    "signInTitle": "Entrar",
+    "signUpTitle": "Criar conta",
+    "email": "E-mail",
+    "password": "Palavra-passe",
+    "confirmPassword": "Confirmar palavra-passe",
+    "verificationCode": "Código de verificação",
+    "codeHelper": "Introduza o código de 3 dígitos do e-mail.",
+    "codeExpires": "O código expira dentro de {{time}}.",
+    "alreadyHave": "Já tem uma conta?",
+    "dontHave": "Ainda não tem conta?",
+    "sendCode": "Enviar código",
+    "resendCode": "Reenviar código",
+    "blockedTitle": "Registo bloqueado",
+    "codeExpired": "Este código expirou. Peça um novo.",
+    "emailRequired": "O e-mail é obrigatório.",
+    "emailTooShort": "O e-mail tem de ter pelo menos {{min}} caracteres.",
+    "emailTooLong": "O e-mail não pode ter mais de {{max}} caracteres.",
+    "emailInvalid": "Introduza um endereço de e-mail válido.",
+    "passwordRequired": "A palavra-passe é obrigatória.",
+    "passwordTooShort": "Use pelo menos {{min}} caracteres.",
+    "passwordTooLong": "A palavra-passe não pode ter mais de {{max}} caracteres.",
+    "confirmRequired": "Confirme a palavra-passe.",
+    "passwordMismatch": "As palavras-passe não coincidem.",
+    "codeRequired": "Introduza o código de verificação.",
+    "codeDigits": "Introduza o código de 3 dígitos.",
+    "googleButton": "Continuar com o Google",
+    "googleNotConfigured": "O início de sessão com o Google não está configurado.",
+    "googleUnavailable": "Não foi possível carregar o início de sessão com o Google. Tente novamente.",
+    "googleInvalidToken": "A autenticação Google expirou ou não pôde ser verificada. Tente novamente.",
+    "googleEmailAlreadyRegistered": "Este email já está registado. Inicie sessão com a sua palavra-passe.",
+    "googleTryAgain": "Tente novamente daqui a pouco.",
+    "googleCreateFailed": "Não foi possível criar ou associar a conta Google.",
+    "googleSignInFailed": "Falha no início de sessão com o Google. Tente novamente.",
+    "or": "ou",
+    "forgotPassword": "Esqueceu-se da palavra-passe?",
+    "resetPassword": "Repor palavra-passe",
+    "forgotHelp": "Introduza o seu email. Se existir uma conta com palavra-passe, enviaremos uma ligação para a repor.",
+    "forgotDone": "Se existir uma conta com palavra-passe para este email, receberá uma ligação em breve. Verifique também o spam.",
+    "resetHelp": "Escolha uma nova palavra-passe para o Flashcard Trainer.",
+    "resetDone": "A palavra-passe foi alterada. Já pode iniciar sessão.",
+    "newPassword": "Nova palavra-passe",
+    "savePassword": "Guardar palavra-passe",
+    "sendResetLink": "Enviar ligação",
+    "resetInvalid": "Esta ligação é inválida ou expirou. Peça uma nova.",
+    "tooManyRequests": "Demasiados pedidos. Tente novamente mais tarde.",
+    "recoveryFailed": "Não foi possível concluir o pedido. Tente novamente.",
+    "passwordSize": "A palavra-passe deve ter entre {{min}} e {{max}} caracteres.",
+    "emailQuotaReached": "Foi atingido o limite diário de emails. Tente novamente mais tarde.",
+    "registrationBlocked": "Demasiadas tentativas de registo. Tente novamente dentro de uma hora.",
+    "emailAlreadyRegistered": "Já existe uma conta com este email.",
+    "tooManyCodes": "Demasiados códigos incorretos. Peça um novo.",
+    "requestNewCode": "Peça um novo código de verificação.",
+    "codeIncorrect_one": "Código incorreto. Resta {{count}} tentativa.",
+    "codeIncorrect_few": "Código incorreto. Restam {{count}} tentativas.",
+    "codeIncorrect_many": "Código incorreto. Restam {{count}} tentativas.",
+    "codeIncorrect_other": "Código incorreto. Restam {{count}} tentativas."
+  },
+  "notices": {
+    "setSaved": "Conjunto guardado.",
+    "setRemoved": "Conjunto removido.",
+    "imported_one": "{{count}} cartão importado.",
+    "imported_few": "{{count}} cartões importados.",
+    "imported_many": "{{count}} cartões importados.",
+    "imported_other": "{{count}} cartões importados."
+  },
+  "errors": {
+    "generic": "Algo correu mal. Tente novamente.",
+    "network": "Não foi possível contactar o servidor. Verifique a ligação.",
+    "sendCode": "Não foi possível enviar o e-mail de verificação.",
+    "createAccount": "Não foi possível criar a conta.",
+    "signIn": "Não foi possível entrar.",
+    "authenticationFailed": "Falha na autenticação.",
+    "loadAccount": "Não foi possível carregar a conta.",
+    "loadSets": "Não foi possível carregar os conjuntos.",
+    "loadSet": "Não foi possível carregar este conjunto.",
+    "createSet": "Não foi possível criar o conjunto.",
+    "removeSet": "Não foi possível remover o conjunto.",
+    "importCards": "Não foi possível importar os cartões.",
+    "refreshStorage": "Não foi possível atualizar o espaço usado.",
+    "exportSet": "Não foi possível exportar o conjunto.",
+    "noCards": "Este conjunto ainda não tem cartões. Adicione alguns antes de treinar.",
+    "startTraining": "Não foi possível iniciar o treino deste conjunto.",
+    "saveCard": "Não foi possível guardar este cartão.",
+    "answerCard": "Não foi possível guardar a resposta.",
+    "saveScheme": "Não foi possível guardar o esquema de cores.",
+    "savePreferences": "Não foi possível guardar as preferências de treino.",
+    "saveSessionLimit": "Não foi possível guardar o limite da sessão.",
+    "saveSettings": "Não foi possível guardar as definições.",
+    "loadStatistics": "Não foi possível carregar as estatísticas.",
+    "duplicateFront": "Já existe um cartão com a frente «{{front}}» neste conjunto.",
+    "accountLimit": "Esta conta está limitada a {{limit, number}} caracteres. Com esta alteração, usaria {{used, number}}.",
+    "cardNotFound": "Não foi possível encontrar este cartão.",
+    "deleteAccount": "Não foi possível eliminar a conta. Tente novamente."
+  }
+}

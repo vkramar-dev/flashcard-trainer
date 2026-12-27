@@ -1,0 +1,466 @@
+{
+  "app": {
+    "documentTitle": "Entraîneur de cartes gratuit – sans pub, sans abonnement",
+    "name": "Flashcard Trainer"
+  },
+  "common": {
+    "cancel": "Annuler",
+    "save": "Enregistrer",
+    "saving": "Enregistrement...",
+    "confirm": "Confirmer",
+    "remove": "Supprimer",
+    "discard": "Abandonner",
+    "back": "Retour",
+    "backToSets": "Retour aux séries",
+    "retry": "Réessayer",
+    "loading": "Chargement...",
+    "somethingWentWrong": "Une erreur s’est produite",
+    "unknown": "inconnu",
+    "ok": "OK",
+    "front": "Recto",
+    "backSide": "Verso",
+    "next": "Suivant",
+    "all": "Toutes",
+    "addCard": "Ajouter une carte",
+    "cards": "Cartes"
+  },
+  "nav": {
+    "home": "Accueil",
+    "statistics": "Statistiques",
+    "settings": "Réglages",
+    "about": "À propos",
+    "signIn": "Connexion",
+    "signUp": "Inscription",
+    "signOut": "Déconnexion",
+    "openMenu": "Ouvrir le menu",
+    "main": "Navigation principale",
+    "language": "Langue"
+  },
+  "footer": {
+    "storageUsed": "Espace utilisé :",
+    "storageUsedAria": "Espace utilisé",
+    "usedCharacters": "{{used}} caractères utilisés sur {{limit}}"
+  },
+  "home": {
+    "checkingSession": "Vérification de la session...",
+    "yourSets": "Vos séries",
+    "startOrCreate": "Entraînez-vous avec une série, ou créez-en une.",
+    "newSet": "Nouvelle série",
+    "loadingSets": "Chargement de vos séries...",
+    "couldNotLoad": "Impossible de charger les séries.",
+    "couldNotStart": "Impossible de lancer l’entraînement.",
+    "removeTitle": "Supprimer cette série ?",
+    "removeDescription_one": "La série « {{name}} » et sa carte seront définitivement supprimées, ainsi que votre progression.",
+    "removeDescription_few": "La série « {{name}} » et ses {{count}} cartes seront définitivement supprimées, ainsi que votre progression.",
+    "removeDescription_many": "La série « {{name}} » et ses {{count}} cartes seront définitivement supprimées, ainsi que votre progression.",
+    "removeDescription_other": "La série « {{name}} » et ses {{count}} cartes seront définitivement supprimées, ainsi que votre progression.",
+    "heroTitle": "Apprenez avec des cartes",
+    "heroSubtitle": "Créez des séries, entraînez-vous et reprenez depuis n’importe quel appareil.",
+    "heroFree": "100 % gratuit · Sans publicité · Sans abonnement",
+    "createAccount": "Créer un compte",
+    "signIn": "Se connecter",
+    "highlightCreate": "Créez des cartes ou importez-les depuis un fichier CSV",
+    "highlightTrack": "Suivez ce que vous savez déjà et ce qu’il faut encore réviser",
+    "highlightResume": "Reprenez exactement là où vous vous êtes arrêté",
+    "emptyTitle": "Créez votre première série",
+    "emptyDescription": "Ajoutez des cartes et commencez à vous entraîner en quelques minutes.",
+    "createFirst": "Créer la première série",
+    "importLater": "Vous pourrez importer des cartes une fois la série créée.",
+    "newHere": "Nouveau ici ?"
+  },
+  "sets": {
+    "actionsFor": "Actions pour {{name}}",
+    "startTraining": "Commencer {{name}}",
+    "start": "Commencer",
+    "viewCards": "Voir les cartes",
+    "addEdit": "Modifier",
+    "import": "Importer",
+    "export": "Exporter",
+    "statistics": "Statistiques",
+    "remove": "Supprimer",
+    "modified": "Modifié : {{date}}",
+    "lastTrained": "Dernier entraînement : {{date}}",
+    "cardCount_one": "{{count}} carte",
+    "cardCount_few": "{{count}} cartes",
+    "cardCount_many": "{{count}} cartes",
+    "cardCount_other": "{{count}} cartes",
+    "loadingCards": "Chargement des cartes...",
+    "setNotFound": "Cette série est introuvable.",
+    "noCardsTitle": "Cette série ne contient encore aucune carte.",
+    "noCardsDescription": "Les cartes ajoutées pendant la modification apparaîtront ici.",
+    "viewAria": "Affichage des cartes",
+    "tiles": "Vignettes",
+    "list": "Liste"
+  },
+  "edit": {
+    "titleNew": "Nouvelle série",
+    "titleEdit": "Modifier la série",
+    "description": "Les cartes ne sont enregistrées que lorsque vous sauvegardez. Les lignes vides sont ignorées.",
+    "loading": "Chargement de cette série...",
+    "setName": "Nom de la série",
+    "nameRequired": "Veuillez saisir un nom pour cette série.",
+    "nameTooLong": "Le nom ne peut pas dépasser {{max}} caractères.",
+    "frontRequired": "Saisissez le recto.",
+    "frontTooLong": "Le recto ne peut pas dépasser {{max}} caractères.",
+    "backTooLong": "Le verso ne peut pas dépasser {{max}} caractères.",
+    "everyCardNeedsFront": "Chaque carte doit avoir un recto.",
+    "duplicateFront": "Une carte avec ce recto existe déjà dans cette série.",
+    "removeCard": "Supprimer la carte {{number}}",
+    "discardTitle": "Abandonner les modifications non enregistrées ?",
+    "discardDescription": "Des modifications n’ont pas encore été enregistrées. Si vous quittez maintenant, elles seront perdues."
+  },
+  "import": {
+    "title": "Importer des cartes dans {{name}}",
+    "titlePlain": "Importer des cartes",
+    "help": "Choisissez un fichier CSV avec une carte par ligne : la première colonne est le recto, la seconde le verso. Le verso peut être vide. Exemple :",
+    "chooseFile": "Choisir un fichier CSV",
+    "ready_one": "— {{count}} carte prête à être importée",
+    "ready_few": "— {{count}} cartes prêtes à être importées",
+    "ready_many": "— {{count}} cartes prêtes à être importées",
+    "ready_other": "— {{count}} cartes prêtes à être importées",
+    "how": "Comment ajouter les cartes ?",
+    "append": "Les ajouter aux cartes existantes",
+    "replace": "Remplacer toutes les cartes existantes",
+    "replaceWarning_one": "La carte déjà présente dans cette série sera supprimée, ainsi que sa progression.",
+    "replaceWarning_few": "Les {{count}} cartes de cette série seront supprimées, ainsi que leur progression.",
+    "replaceWarning_many": "Les {{count}} cartes de cette série seront supprimées, ainsi que leur progression.",
+    "replaceWarning_other": "Les {{count}} cartes de cette série seront supprimées, ainsi que leur progression.",
+    "importing": "Importation...",
+    "import": "Importer",
+    "unreadable": "Impossible de lire le fichier. Choisissez un fichier CSV valide.",
+    "quoteStart": "Une valeur entre guillemets doit commencer au début de la colonne.",
+    "unclosed": "Le fichier contient une valeur entre guillemets non fermée.",
+    "emptyFile": "Le fichier ne contient aucune carte.",
+    "noValidRows": "Aucune ligne valide n’a été trouvée. Chaque ligne doit avoir un recto d’au plus {{frontMax}} caractères. Le verso peut être vide et doit faire au plus {{backMax}} caractères.",
+    "invalidRows_one": "La ligne {{rows}} doit avoir un recto d’au plus {{frontMax}} caractères. Le verso peut être vide et doit faire au plus {{backMax}} caractères.",
+    "invalidRows_few": "Les lignes {{rows}} doivent avoir un recto d’au plus {{frontMax}} caractères. Le verso peut être vide et doit faire au plus {{backMax}} caractères.",
+    "invalidRows_many": "Les lignes {{rows}} doivent avoir un recto d’au plus {{frontMax}} caractères. Le verso peut être vide et doit faire au plus {{backMax}} caractères.",
+    "invalidRows_other": "Les lignes {{rows}} doivent avoir un recto d’au plus {{frontMax}} caractères. Le verso peut être vide et doit faire au plus {{backMax}} caractères."
+  },
+  "training": {
+    "title": "Entraînement",
+    "fallbackSet": "Série d’entraînement",
+    "description": "Touchez pour retourner la carte, puis indiquez si vous saviez la réponse.",
+    "invalidLink": "Ce lien d’entraînement n’est pas valide.",
+    "couldNotStart": "Impossible de lancer l’entraînement.",
+    "endSession": "Terminer la session",
+    "cardPosition": "Carte {{position}} sur {{total}}",
+    "progress": "Progression de l’entraînement",
+    "answerGroup": "Vous saviez cette carte ? Les deux réponses enregistrent le résultat et passent à la suivante.",
+    "dontKnow": "Je ne sais pas",
+    "know": "Je sais",
+    "complete": "Entraînement terminé",
+    "reviewed_one": "La carte de cette série a été revue et votre réponse est enregistrée.",
+    "reviewed_few": "Les {{count}} cartes de cette série ont été revues et vos réponses sont enregistrées.",
+    "reviewed_many": "Les {{count}} cartes de cette série ont été revues et vos réponses sont enregistrées.",
+    "reviewed_other": "Les {{count}} cartes de cette série ont été revues et vos réponses sont enregistrées.",
+    "mistakes_one": "{{count}} carte marquée « Je ne sais pas »",
+    "mistakes_few": "{{count}} cartes marquées « Je ne sais pas »",
+    "mistakes_many": "{{count}} cartes marquées « Je ne sais pas »",
+    "mistakes_other": "{{count}} cartes marquées « Je ne sais pas »",
+    "repeatMistakes_one": "Revoir l’erreur ({{count}})",
+    "repeatMistakes_few": "Revoir les erreurs ({{count}})",
+    "repeatMistakes_many": "Revoir les erreurs ({{count}})",
+    "repeatMistakes_other": "Revoir les erreurs ({{count}})",
+    "trainAgain": "Recommencer",
+    "viewStatistics": "Voir les statistiques",
+    "editSide": "Modifier le {{side}}",
+    "flashcardLabel": "Carte, affichant le {{side}}. Activez-la pour la retourner.",
+    "sideFront": "recto",
+    "sideBack": "verso"
+  },
+  "hint": {
+    "hint": "Indice",
+    "nextLetter": "Lettre suivante",
+    "progress": "{{revealed}} / {{limit}}",
+    "first": "Afficher la première lettre de la réponse",
+    "next": "Afficher la lettre suivante de la réponse",
+    "done": "Lettres affichées : {{revealed}} sur {{limit}}"
+  },
+  "statistics": {
+    "title": "Statistiques",
+    "signedOutDescription": "Suivez l’avancement de votre entraînement.",
+    "signedOutTitle": "Connectez-vous pour voir votre progression",
+    "signedOutBody": "Vos statistiques d’entraînement sont enregistrées dans votre compte.",
+    "description": "La progression de chaque série : la fréquence d’affichage de chaque carte et celles que vous manquez le plus.",
+    "loading": "Chargement de vos statistiques...",
+    "couldNotLoad": "Impossible de charger les statistiques.",
+    "emptyTitle": "Pas encore de statistiques",
+    "emptyDescription": "Dès que vous créez une série et que vous vous entraînez, la progression s’affichera ici.",
+    "learntPercent": "{{percent}} % apprises",
+    "progressAria": "Progression de {{name}}",
+    "cardsInSet": "Cartes dans la série",
+    "cardsLearnt": "Cartes apprises",
+    "cardsShown": "Affichages au total",
+    "hardest": "Cartes les plus difficiles",
+    "hardestHelp": "Classées selon le nombre de réponses « Je ne sais pas ».",
+    "sideA": "Face A",
+    "sideB": "Face B",
+    "missed": "Ratées",
+    "missRate": "Taux d’échec"
+  },
+  "settings": {
+    "title": "Réglages",
+    "description": "Réglez vos préférences d’entraînement.",
+    "signedOutTitle": "Connectez-vous pour modifier les réglages",
+    "signedOutBody": "Vos préférences sont enregistrées dans le compte et vous suivent sur tous vos appareils.",
+    "hideLearned": "Masquer les mots appris",
+    "hideLearnedHelp": "Les cartes apprises apparaissent moins souvent, mais restent dans l’entraînement.",
+    "maxCards": "Nombre maximal de cartes par session",
+    "maxCardsHelp": "Limite le nombre de cartes dans les nouvelles sessions.",
+    "cardsPerSession": "Cartes par session",
+    "colorSettings": "Couleurs",
+    "colorScheme": "Jeu de couleurs",
+    "deleteAccount": "Supprimer le compte",
+    "deleteAccountHelp": "Le compte est supprimé avec toutes les séries et les statistiques.",
+    "deleteAccountTitle": "Supprimer votre compte ?",
+    "deleteAccountWarning": "Votre compte, toutes les séries, les cartes, les statistiques et les réglages seront supprimés définitivement. Si vous avez encore besoin des cartes, exportez-les d’abord.",
+    "deleteAccountConfirm": "Pour confirmer, saisissez {{email}}"
+  },
+  "themes": {
+    "coastal": "Littoral",
+    "porcelain": "Porcelaine",
+    "mist": "Brume",
+    "slate": "Ardoise",
+    "espresso": "Espresso",
+    "graphite": "Graphite",
+    "indigo": "Indigo",
+    "midnight": "Minuit",
+    "forest": "Forêt"
+  },
+  "about": {
+    "title": "À propos",
+    "description": "Un moyen simple de réviser ce que vous voulez retenir.",
+    "recallTitle": "Apprendre par la récupération active",
+    "recall1": "Flashcard Trainer repose sur la récupération active : au lieu de relire, vous essayez de retrouver la réponse de mémoire.",
+    "recall2": "Créez vos propres séries, entraînez-vous à votre rythme et utilisez les statistiques pour revenir sur ce qui demande encore de l’attention.",
+    "recall3": "L’application permet de mélanger l’entraînement, de montrer moins souvent les cartes apprises, d’importer et d’exporter en CSV, et de conserver un compte avec les réglages et la progression.",
+    "technology": "Technologie",
+    "technologyBody": "Flashcard Trainer est une application web construite avec React, TypeScript, Redux Toolkit et Material UI côté client, et avec ASP.NET Core Web API, Entity Framework Core, ASP.NET Core Identity, SQL Server et MongoDB côté serveur.",
+    "contact": "Contact",
+    "email": "E-mail :"
+  },
+  "legal": {
+    "signUpNotice": "En créant un compte, vous acceptez les <terms>Conditions d’utilisation</terms>. La <privacy>Politique de confidentialité</privacy> explique comment vos données sont utilisées.",
+    "updated": "Dernière mise à jour : 27 décembre 2026",
+    "privacy": {
+      "title": "Politique de confidentialité",
+      "sections": [
+        {
+          "title": "Qui est responsable de vos données",
+          "text": [
+            "Flashcard Trainer est un projet personnel gratuit. Le responsable du traitement est Volodymyr Kramar (Vladimir Kramar), Bulgarie. Mon adresse e-mail se trouve à la fin de cette page."
+          ]
+        },
+        {
+          "title": "Quelles données sont conservées",
+          "text": [
+            "Compte : votre adresse e-mail et une empreinte (hash) de votre mot de passe. Si vous vous connectez avec Google, l’identifiant de votre compte Google est conservé à la place du mot de passe. Votre nom et votre photo Google ne sont pas conservés. Il est impossible de créer un compte sans adresse e-mail.",
+            "Vos contenus : séries, cartes, résultats d’entraînement et réglages.",
+            "Demandes d’inscription et de réinitialisation du mot de passe : l’heure, l’adresse IP et l’adresse e-mail. Pour une réinitialisation, seule une empreinte de l’adresse e-mail est conservée.",
+            "Journal technique : visites, nouvelles inscriptions et erreurs. Une entrée peut contenir l’adresse IP, le navigateur, l’adresse de la page et, lors d’une inscription ou si vous êtes connecté, votre adresse e-mail."
+          ]
+        },
+        {
+          "title": "À quoi elles servent",
+          "text": [
+            "Le compte et vos contenus sont nécessaires pour fournir le service auquel vous vous êtes inscrit (article 6, paragraphe 1, point b) du RGPD, exécution d’un contrat).",
+            "Les adresses IP, les demandes d’inscription et de réinitialisation du mot de passe et le journal technique servent à protéger le site contre les abus et à trouver les erreurs (article 6, paragraphe 1, point f) du RGPD, intérêt légitime).",
+            "Il n’y a ni publicité, ni profilage, ni décision automatisée. Vos données ne sont pas vendues."
+          ]
+        },
+        {
+          "title": "Où elles sont conservées et qui les reçoit",
+          "text": [
+            "SmarterASP.NET (États-Unis) héberge le site, les comptes et le journal technique sur des serveurs situés aux Pays-Bas.",
+            "MongoDB Atlas (États-Unis) conserve les séries, les cartes et les réglages sur des serveurs situés en Allemagne.",
+            "Resend (États-Unis) envoie les e-mails contenant les codes de vérification et les liens de réinitialisation du mot de passe et reçoit pour cela votre adresse e-mail.",
+            "Google (États-Unis) fournit le bouton de connexion avec Google. Lorsque vous ouvrez la fenêtre de connexion ou d’inscription, Google reçoit votre adresse IP.",
+            "Si l’une de ces entreprises traite des données aux États-Unis, le transfert repose sur le EU-U.S. Data Privacy Framework ou sur les clauses contractuelles types de la Commission européenne."
+          ]
+        },
+        {
+          "title": "Combien de temps elles sont conservées",
+          "text": [
+            "Le compte et vos contenus sont conservés jusqu’à ce que vous les supprimiez. Vous pouvez supprimer le compte dans les réglages à tout moment. Toutes les séries, les cartes, les résultats d’entraînement et les réglages sont supprimés avec lui.",
+            "Les demandes d’inscription et de réinitialisation du mot de passe sont supprimées au bout d’environ 30 jours, même si vous supprimez le compte plus tôt : elles servent à limiter le nombre d’e-mails envoyés par le site.",
+            "Le journal technique est conservé aussi longtemps que nécessaire pour protéger le site et trouver les erreurs."
+          ]
+        },
+        {
+          "title": "Cookies et stockage du navigateur",
+          "text": [
+            "Le site utilise un seul cookie. Il vous garde connecté pendant un jour et ne sert à rien d’autre.",
+            "Le stockage du navigateur contient la langue, le thème, une marque indiquant que vous êtes connecté et l’entraînement non terminé.",
+            "Il n’y a pas de cookies publicitaires ou analytiques. Google peut déposer ses propres cookies lorsque vous vous connectez avec Google."
+          ]
+        },
+        {
+          "title": "Vos droits",
+          "text": [
+            "Vous pouvez à tout moment supprimer votre compte et exporter vos cartes dans un fichier CSV. Vous pouvez aussi demander une copie de vos données dans un format lisible par machine, les faire rectifier ou limiter leur utilisation.",
+            "Vous avez aussi d’autres droits prévus par le RGPD, notamment celui de vous opposer à l’utilisation de vos données et de vous adresser à une autorité de protection des données."
+          ]
+        },
+        {
+          "title": "Modifications",
+          "text": [
+            "Si cette politique change, la nouvelle version et sa date apparaîtront sur cette page."
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "title": "Conditions d’utilisation",
+      "sections": [
+        {
+          "title": "Le service",
+          "text": [
+            "Flashcard Trainer est un projet personnel gratuit de Volodymyr Kramar (Vladimir Kramar), Bulgarie. En créant un compte, vous acceptez ces conditions."
+          ]
+        },
+        {
+          "title": "Votre compte",
+          "text": [
+            "Gardez votre mot de passe secret.",
+            "Vous pouvez à tout moment cesser d’utiliser le service et supprimer le compte dans les réglages."
+          ]
+        },
+        {
+          "title": "Vos contenus",
+          "text": [
+            "Vos séries et vos cartes restent les vôtres. Les autres utilisateurs ne peuvent pas les voir. Je les conserve et les traite uniquement pour fournir le service.",
+            "N’ajoutez que des contenus que vous avez le droit d’utiliser."
+          ]
+        },
+        {
+          "title": "Ce qui est interdit",
+          "text": [
+            "Il est interdit de conserver des contenus illégaux, d’attaquer ou de surcharger le site, de contourner ses limites et d’essayer d’accéder aux comptes d’autres personnes. Un compte qui enfreint ces règles peut être fermé.",
+            "Pour signaler un contenu illégal ou une autre infraction, écrivez à l’adresse indiquée à la fin de cette page."
+          ]
+        },
+        {
+          "title": "Disponibilité",
+          "text": [
+            "Le service est fourni tel quel. C’est un service en activité et des interruptions sont théoriquement possibles. La quantité de texte d’un compte est limitée.",
+            "Vous pouvez exporter les séries importantes dans un fichier CSV pour en avoir votre propre copie."
+          ]
+        },
+        {
+          "title": "Responsabilité",
+          "text": [
+            "Dans la mesure permise par la loi, je ne suis pas responsable des pertes de données ni des autres dommages causés par l’utilisation du service. Cela ne limite ni la responsabilité que la loi interdit d’exclure, ni vos droits de consommateur."
+          ]
+        },
+        {
+          "title": "Droit applicable",
+          "text": [
+            "Le droit bulgare s’applique. Si vous êtes un consommateur d’un autre pays, vous conservez la protection des règles impératives de ce pays."
+          ]
+        },
+        {
+          "title": "Modifications",
+          "text": [
+            "Si ces conditions changent, la nouvelle version et sa date apparaîtront sur cette page."
+          ]
+        }
+      ]
+    }
+  },
+  "auth": {
+    "signInTitle": "Connexion",
+    "signUpTitle": "Inscription",
+    "email": "E-mail",
+    "password": "Mot de passe",
+    "confirmPassword": "Confirmer le mot de passe",
+    "verificationCode": "Code de vérification",
+    "codeHelper": "Saisissez le code à 3 chiffres reçu par e-mail.",
+    "codeExpires": "Le code expire dans {{time}}.",
+    "alreadyHave": "Vous avez déjà un compte ?",
+    "dontHave": "Vous n’avez pas de compte ?",
+    "sendCode": "Envoyer le code",
+    "resendCode": "Renvoyer le code",
+    "blockedTitle": "Inscription bloquée",
+    "codeExpired": "Ce code a expiré. Demandez-en un nouveau.",
+    "emailRequired": "L’e-mail est obligatoire.",
+    "emailTooShort": "L’e-mail doit contenir au moins {{min}} caractères.",
+    "emailTooLong": "L’e-mail ne peut pas dépasser {{max}} caractères.",
+    "emailInvalid": "Saisissez une adresse e-mail valide.",
+    "passwordRequired": "Le mot de passe est obligatoire.",
+    "passwordTooShort": "Utilisez au moins {{min}} caractères.",
+    "passwordTooLong": "Le mot de passe ne peut pas dépasser {{max}} caractères.",
+    "confirmRequired": "Veuillez confirmer le mot de passe.",
+    "passwordMismatch": "Les mots de passe ne correspondent pas.",
+    "codeRequired": "Saisissez le code de vérification.",
+    "codeDigits": "Saisissez le code à 3 chiffres.",
+    "googleButton": "Continuer avec Google",
+    "googleNotConfigured": "La connexion avec Google n’est pas configurée.",
+    "googleUnavailable": "Impossible de charger la connexion avec Google. Réessayez.",
+    "googleInvalidToken": "La connexion Google a expiré ou n’a pas pu être vérifiée. Réessayez.",
+    "googleEmailAlreadyRegistered": "Cette adresse est déjà enregistrée. Connectez-vous avec votre mot de passe.",
+    "googleTryAgain": "Veuillez réessayer dans un instant.",
+    "googleCreateFailed": "Impossible de créer ou d’associer le compte Google.",
+    "googleSignInFailed": "Échec de la connexion avec Google. Réessayez.",
+    "or": "ou",
+    "forgotPassword": "Mot de passe oublié ?",
+    "resetPassword": "Réinitialiser le mot de passe",
+    "forgotHelp": "Saisissez votre adresse e-mail. Si un compte avec mot de passe existe, nous enverrons un lien de réinitialisation.",
+    "forgotDone": "Si un compte avec mot de passe existe pour cette adresse, vous recevrez bientôt un lien. Vérifiez aussi les spams.",
+    "resetHelp": "Choisissez un nouveau mot de passe pour Flashcard Trainer.",
+    "resetDone": "Mot de passe modifié. Vous pouvez vous connecter.",
+    "newPassword": "Nouveau mot de passe",
+    "savePassword": "Enregistrer le mot de passe",
+    "sendResetLink": "Envoyer le lien",
+    "resetInvalid": "Ce lien est invalide ou a expiré. Demandez-en un nouveau.",
+    "tooManyRequests": "Trop de demandes. Réessayez plus tard.",
+    "recoveryFailed": "Impossible de terminer la demande. Réessayez.",
+    "passwordSize": "Le mot de passe doit contenir entre {{min}} et {{max}} caractères.",
+    "emailQuotaReached": "La limite quotidienne d’envoi d’e-mails est atteinte. Réessayez plus tard.",
+    "registrationBlocked": "Trop de tentatives d’inscription. Réessayez dans une heure.",
+    "emailAlreadyRegistered": "Un compte existe déjà avec cette adresse.",
+    "tooManyCodes": "Trop de codes incorrects. Demandez-en un nouveau.",
+    "requestNewCode": "Demandez un nouveau code de vérification.",
+    "codeIncorrect_one": "Code incorrect. Il reste {{count}} tentative.",
+    "codeIncorrect_few": "Code incorrect. Il reste {{count}} tentatives.",
+    "codeIncorrect_many": "Code incorrect. Il reste {{count}} tentatives.",
+    "codeIncorrect_other": "Code incorrect. Il reste {{count}} tentatives."
+  },
+  "notices": {
+    "setSaved": "Série enregistrée.",
+    "setRemoved": "Série supprimée.",
+    "imported_one": "{{count}} carte importée.",
+    "imported_few": "{{count}} cartes importées.",
+    "imported_many": "{{count}} cartes importées.",
+    "imported_other": "{{count}} cartes importées."
+  },
+  "errors": {
+    "generic": "Une erreur s’est produite. Veuillez réessayer.",
+    "network": "Impossible de joindre le serveur. Vérifiez votre connexion.",
+    "sendCode": "Impossible d’envoyer l’e-mail de vérification.",
+    "createAccount": "Impossible de créer le compte.",
+    "signIn": "Impossible de se connecter.",
+    "authenticationFailed": "Échec de l’authentification.",
+    "loadAccount": "Impossible de charger le compte.",
+    "loadSets": "Impossible de charger les séries.",
+    "loadSet": "Impossible de charger cette série.",
+    "createSet": "Impossible de créer la série.",
+    "removeSet": "Impossible de supprimer la série.",
+    "importCards": "Impossible d’importer les cartes.",
+    "refreshStorage": "Impossible d’actualiser l’espace utilisé.",
+    "exportSet": "Impossible d’exporter la série.",
+    "noCards": "Cette série ne contient encore aucune carte. Ajoutez-en avant de vous entraîner.",
+    "startTraining": "Impossible de lancer l’entraînement de cette série.",
+    "saveCard": "Impossible d’enregistrer cette carte.",
+    "answerCard": "Impossible d’enregistrer la réponse.",
+    "saveScheme": "Impossible d’enregistrer le jeu de couleurs.",
+    "savePreferences": "Impossible d’enregistrer les préférences d’entraînement.",
+    "saveSessionLimit": "Impossible d’enregistrer la limite de session.",
+    "saveSettings": "Impossible d’enregistrer les réglages.",
+    "loadStatistics": "Impossible de charger les statistiques.",
+    "duplicateFront": "Une carte avec le recto « {{front}} » existe déjà dans cette série.",
+    "accountLimit": "Ce compte est limité à {{limit, number}} caractères. Avec cette modification, il en utiliserait {{used, number}}.",
+    "cardNotFound": "Cette carte est introuvable.",
+    "deleteAccount": "Impossible de supprimer le compte. Veuillez réessayer."
+  }
+}

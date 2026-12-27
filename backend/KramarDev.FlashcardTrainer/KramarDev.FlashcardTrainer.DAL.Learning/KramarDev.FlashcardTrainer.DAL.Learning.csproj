@@ -1,0 +1,19 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <Description>MongoDB data access layer for Flashcard Trainer.</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\KramarDev.FlashcardTrainer.IDAL.Learning\KramarDev.FlashcardTrainer.IDAL.Learning.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="MongoDB.Driver" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Database\Documents\" />
+  </ItemGroup>
+
+</Project>

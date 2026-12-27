@@ -1,0 +1,112 @@
+services:
+  sqlserver:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+
+    environment:
+      ACCEPT_EULA: "Y"
+      MSSQL_PID: Developer
+      MSSQL_SA_PASSWORD: ${MSSQL_SA_PASSWORD:?Password is required}
+
+    healthcheck:
+      test:
+        - CMD-SHELL
+        - /opt/mssql-tools18/bin/sqlcmd -S localhost -U sa -P "$$MSSQL_SA_PASSWORD" -C -b -Q "SELECT 1;"
+      interval: 5s
+      timeout: 5s
+      retries: 30
+      start_period: 20s
+
+  mongodb:
+    image: mongo:8
+
+    # Transactions need a replica set, even with a single server.
+    command: ["--replSet", "rs0", "--bind_ip_all"]
+
+    healthcheck:
+      # The first check creates the replica set, the next ones wait until it accepts changes.
+      test:
+        - CMD
+        - mongosh
+        - --quiet
+        - --eval
+        - |
+          try { rs.status() }
+          catch { rs.initiate({ _id: "rs0", members: [{ _id: 0, host: "mongodb:27017" }] }) }
+          if (!db.hello().isWritablePrimary) quit(1)
+      interval: 5s
+      timeout: 5s
+      retries: 30
+
+  backend:
+    build:
+      context: ./backend/KramarDev.FlashcardTrainer
+      dockerfile: Dockerfile
+
+    depends_on:
+      sqlserver:
+        condition: service_healthy
+      mongodb:
+        condition: service_healthy
+
+    healthcheck:
+      # The image has no curl. The port opens only after both databases are prepared.
+      test: ["CMD", "bash", "-c", "</dev/tcp/localhost/8080"]
+      interval: 2s
+      timeout: 5s
+      retries: 60
+
+    environment:
+      ASPNETCORE_ENVIRONMENT: Testing
+
+      ConnectionStrings__FC_AuthDb: "Server=sqlserver,1433;Database=FlashcardAuthDb_Testing;User Id=sa;Password=${MSSQL_SA_PASSWORD};TrustServerCertificate=True;"
+      ConnectionStrings__FC_LearningDb: "mongodb://mongodb:27017/FlashcardLearningDb_Testing?replicaSet=rs0"
+
+      JWTSettings__FC_TokenKey: ${JWT_TOKEN_KEY:?Token key is required}
+
+      Resend__FC_ApiKey: re_test_placeholder
+      Resend__FC_FromEmail: noreply@example.com
+      Resend__FC_FromName: Flashcard Trainer Tests
+
+      TestUsers__0__Email: integration-test@example.com
+      TestUsers__0__Password: ${TEST_USER_PASSWORD_1:?Password is required}
+
+      TestUsers__1__Email: e2e-test@example.com
+      TestUsers__1__Password: ${TEST_USER_PASSWORD_2:?Password is required}
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+      args:
+        VITE_API_BASE_URL: "https://localhost:7292/api"
+
+  # Every browser accepts the session cookie over HTTPS. Caddy creates the certificate by itself.
+  https-proxy:
+    image: caddy:2-alpine
+
+    depends_on:
+      backend:
+        condition: service_healthy
+      frontend:
+        condition: service_started
+
+    ports:
+      - "127.0.0.1:3000:3000"
+      - "127.0.0.1:7292:7292"
+
+    configs:
+      - source: caddyfile
+        target: /etc/caddy/Caddyfile
+
+configs:
+  caddyfile:
+    content: |
+      https://localhost:3000 {
+        tls internal
+        reverse_proxy frontend:8080
+      }
+
+      https://localhost:7292 {
+        tls internal
+        reverse_proxy backend:8080
+      }

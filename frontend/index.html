@@ -1,0 +1,196 @@
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <!--
+      The browser loads only what is listed here: add the address of any new external resource.
+      frame-ancestors works only as a response header, so it is in nginx.conf and web.config.
+      Inline styles are allowed for MUI and the Google button, data: images for the logo on that button.
+    -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="
+        default-src 'self';
+        script-src 'self' https://accounts.google.com/gsi/client;
+        style-src 'self' 'unsafe-inline' https://accounts.google.com/gsi/style;
+        font-src 'self';
+        img-src 'self' data:;
+        connect-src 'self' %VITE_API_BASE_URL%/ https://accounts.google.com/gsi/;
+        frame-src https://accounts.google.com/gsi/;
+        object-src 'none';
+        base-uri 'none';
+        form-action 'none'
+      "
+    />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Free Online Flashcard Trainer – No Ads, No Subscriptions</title>
+
+    <meta
+      name="description"
+      content="Create flashcards, learn vocabulary, and track your progress. A completely free online flashcard trainer with no ads, no subscriptions, and no hidden fees."
+    />
+
+    <meta name="robots" content="index, follow" />
+
+    <meta name="msvalidate.01" content="B1366E0CFC4CE266F59A4404C3E2F30D" />
+
+    <link rel="canonical" href="https://flashcard-trainer.online/" />
+
+    <!-- This page selects the language itself. The same list is in public/<language>/index.html. -->
+    <link rel="alternate" hreflang="en" href="https://flashcard-trainer.online/en/" />
+    <link rel="alternate" hreflang="ru" href="https://flashcard-trainer.online/ru/" />
+    <link rel="alternate" hreflang="bg" href="https://flashcard-trainer.online/bg/" />
+    <link rel="alternate" hreflang="es" href="https://flashcard-trainer.online/es/" />
+    <link rel="alternate" hreflang="de" href="https://flashcard-trainer.online/de/" />
+    <link rel="alternate" hreflang="fr" href="https://flashcard-trainer.online/fr/" />
+    <link rel="alternate" hreflang="pt" href="https://flashcard-trainer.online/pt/" />
+    <link rel="alternate" hreflang="ja" href="https://flashcard-trainer.online/ja/" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://flashcard-trainer.online/zh-hans/" />
+    <link rel="alternate" hreflang="x-default" href="https://flashcard-trainer.online/" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://flashcard-trainer.online/" />
+
+    <meta
+      property="og:title"
+      content="Free Online Flashcard Trainer – No Ads, No Subscriptions"
+    />
+
+    <meta
+      property="og:description"
+      content="Create flashcards, learn vocabulary, and track your progress. A completely free online flashcard trainer with no ads, no subscriptions, and no hidden fees."
+    />
+
+    <meta property="og:site_name" content="Flashcard Trainer" />
+
+    <meta
+      property="og:image"
+      content="https://flashcard-trainer.online/social-preview.png"
+    />
+    <meta property="og:image:width" content="1731" />
+    <meta property="og:image:height" content="909" />
+
+    <meta property="og:locale" content="en_US" />
+
+    <meta
+      property="og:image:alt"
+      content="Flashcard Trainer — Remember what matters."
+    />
+
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <meta
+      name="twitter:title"
+      content="Free Online Flashcard Trainer – No Ads, No Subscriptions"
+    />
+
+    <meta
+      name="twitter:description"
+      content="Create flashcards, learn vocabulary, and track your progress. A completely free online flashcard trainer with no ads, no subscriptions, and no hidden fees."
+    />
+
+    <meta
+      name="twitter:image"
+      content="https://flashcard-trainer.online/social-preview.png"
+    />
+
+    <meta
+      name="twitter:image:alt"
+      content="Flashcard Trainer — Remember what matters."
+    />
+
+    <meta name="theme-color" content="#1f2933" />
+
+    <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png" />
+    <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+
+    <link href="/fonts/fonts.css" rel="stylesheet" />
+
+    <script type="application/ld+json">
+            {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Flashcard Trainer",
+        "url": "https://flashcard-trainer.online/",
+        "applicationCategory": "EducationalApplication",
+        "operatingSystem": "Any",
+        "isAccessibleForFree": true,
+        "description": "Create flashcards, learn vocabulary, and track your progress with a completely free online flashcard trainer. No ads, no subscriptions, and no hidden fees.",
+        "inLanguage": [
+          "en",
+          "ru",
+          "bg",
+          "es",
+          "de",
+          "fr",
+          "pt-PT",
+          "ja",
+          "zh-Hans"
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <!--
+      The text is for search engines that do not run scripts. React replaces it.
+      Users see it only if loading takes longer than usual.
+    -->
+    <div id="root">
+      <style>
+        .loading {
+          position: fixed;
+          inset: 0;
+          overflow: auto;
+          padding: 15vh 24px 24px;
+          background: #343a42;
+          color: #fff;
+          font: 16px/1.6 "Inter", "Segoe UI", system-ui, sans-serif;
+          text-align: center;
+          animation: loading 0.2s 0.8s both;
+        }
+        .loading p {
+          max-width: 36em;
+          margin: 0 auto 1em;
+        }
+        .loading a {
+          margin: 0 0.4em;
+          color: #a6c6e3;
+        }
+        @keyframes loading {
+          from {
+            opacity: 0;
+          }
+        }
+      </style>
+      <main class="loading">
+        <h1>Free Online Flashcard Trainer</h1>
+        <p>
+          Create your own flashcards for vocabulary, languages and anything else you want to remember.
+          Practise at your own pace and continue on any device.
+        </p>
+        <p>
+          The statistics show which cards you know and which need more practice. Sets can be imported from
+          a CSV file and exported again.
+        </p>
+        <p>It is completely free: no ads, no subscriptions, no hidden fees.</p>
+        <nav aria-label="Language">
+          <a href="/en/" lang="en">English</a>
+          <a href="/ru/" lang="ru">Русский</a>
+          <a href="/bg/" lang="bg">Български</a>
+          <a href="/es/" lang="es">Español</a>
+          <a href="/de/" lang="de">Deutsch</a>
+          <a href="/fr/" lang="fr">Français</a>
+          <a href="/pt/" lang="pt">Português</a>
+          <a href="/ja/" lang="ja">日本語</a>
+          <a href="/zh-hans/" lang="zh-Hans">简体中文</a>
+        </nav>
+      </main>
+    </div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
